@@ -1,0 +1,22 @@
+---
+description: Un lot à la fois, sans historique de tâches.
+alwaysApply: true
+---
+
+# Lots
+
+- L’index est `implementation/README.md`. Le périmètre stable est `implementation/project-context.md`. Le détail d’un lot est une seule fiche `implementation/NN-*.md`.
+- Lire la fiche du lot demandé, pas toutes les fiches. Ouvrir le contexte projet seulement si le périmètre est ambigu.
+- Pas de `tasks.md`, pas d’archive et pas de journal. Cocher dans la fiche les actions réellement vérifiées. Une ligne de recette suffit.
+- Ne pas recopier le même fait dans le README, le contexte et la fiche.
+- Mode Plan avant de modifier le code ou la base d’un lot. Attendre la validation si elle a été demandée.
+
+# Économie de contexte
+
+- Réutiliser les faits déjà vérifiés dans la conversation tant qu’ils restent valides.
+- Lire la section utile, pas le fichier entier.
+- Élargir seulement si nécessaire : fichier, dossier de la fonctionnalité, puis périmètre plus large.
+- Limiter les recherches. Exclure `vendor/`, `node_modules/`, `var/`, `cache/`, images et logs.
+- Ne pas afficher de bundles, de HTML complet ou de logs entiers.
+- Navigateur seulement pour un changement visible, sur le parcours touché.
+- Pas d’exploration hors demande. La signaler en une phrase si elle est importante.

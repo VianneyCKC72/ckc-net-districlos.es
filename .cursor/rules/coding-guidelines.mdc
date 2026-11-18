@@ -1,0 +1,18 @@
+---
+description: Règles de développement Distvallas, proportionnées à la tâche.
+alwaysApply: true
+---
+
+# Développement
+
+- Dépôt de travail : `C:\laravel\cloture-discount.es`. Remote : `https://github.com/VianneyCKC72/ckc-net-districlos.es.git`.
+- Ne jamais ajouter, récupérer ou pousser `ckc-net/districlos`. Ne pas modifier `C:\laravel\districlos.es`.
+- Préserver les modifications en cours. Aucun changement hors du lot demandé.
+- PrestaShop 8.2. Réutiliser le thème, les overrides et les modules déjà présents. Ne pas modifier le cœur PrestaShop ni un module tiers si un override ou un module du projet suffit.
+- CSS front dans les sources SCSS du thème. Pas de style statique inline dans les templates.
+- Ne pas inventer d’API ni de comportement : vérifier le fichier utile.
+- Hors V1, sauf demande explicite : flux ERP, Divalto, Neo10, Hotspot, marketplaces, Dealt, Oney, configurateur sur mesure par fiche.
+- Boutique locale isolée : pas d’e-mail réel, de paiement live, de cron, ni d’écriture vers la production.
+- Secrets hors du dépôt. Pas d’opération destructive sans accord et moyen de retour arrière.
+- Contrôles proportionnés au changement. Ne pas annoncer un contrôle non fait.
+- Réponse finale courte : résultat, vérifications, limite éventuelle.
