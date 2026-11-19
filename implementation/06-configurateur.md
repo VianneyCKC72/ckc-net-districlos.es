@@ -18,6 +18,12 @@ ES-07 a le catalogue disponible en Espagne, dont les gammes, matériaux, coloris
 - [ ] Adapter textes, visuels, unités, compatibilités, disponibilité et tarifs. Vérifier le recalcul lorsqu’on revient sur une étape. Faire valider des configurations de référence avec quantités et montants attendus.
 - [ ] Contrôler le passage au panier, les changements de quantité, l’indisponibilité et l’affichage selon le groupe client. Tester sur mobile. Vérifier qu’une règle modifiée en back-office se voit côté client.
 
+### Constat
+
+Candidat `d685672`. Parcours 2 → 4 → 1 → 8, hauteur 650 « 0m53 ». Produit 2224 sans référence : zéro attribut correspondant en espagnol (`id_lang` 1).
+
+Après déblocage d’ES-01, comparer la présence du produit 2224, sa déclinaison et sa quantité entre le récapitulatif et le panier, puis la cohérence du total. Cet essai reste à exécuter.
+
 ### Recette
 
 Rejouer un cas simple, un cas avec options, une incompatibilité et une référence indisponible. Les lignes et les totaux du panier concordent avec le récapitulatif.
