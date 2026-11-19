@@ -45,7 +45,7 @@ ES-00 terminé : le dossier est sur `dev` et suit le dépôt espagnol. Valider c
 - [ ] Obtenir un export exploitable et minimisé du catalogue et de la configuration, plus les médias nécessaires. Créer une base locale dédiée. Isoler paramètres, domaine, chemins, caches et secrets. Écarter les données personnelles de production.
 - [ ] Avant le premier démarrage, neutraliser dans cette copie les e-mails sortants, les paiements réels, les crons, les webhooks, l’ERP, le marketing et les anciens scripts de déploiement. Prévoir des boîtes de test et les connecteurs sandbox utiles.
 - [ ] Installer les dépendances selon les fichiers verrouillés, compiler le thème si nécessaire, configurer l’hôte local et vérifier les réécritures d’URL et les images. Consigner les commandes Windows et l’URL testée.
-- [ ] Créer un client et un produit de test si nécessaire. Charger l’accueil, une catégorie, une fiche, le panier et le back-office. Relever les erreurs préexistantes avant tout changement métier.
+- [ ] Créer un client et un produit de test si nécessaire. Charger l’accueil, une catégorie, une fiche, le panier et le back-office. Relever les erreurs préexistantes avant tout changement métier. `3-cloture-rigide` répond en HTTP 200 après création de `ps_specific_price` vide. Limite : tarifs spécifiques non restaurés ; recette tarifaire en attente.
 
 ### Recette
 
