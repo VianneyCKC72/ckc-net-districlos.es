@@ -341,6 +341,7 @@ PROMPT;
                 'description' => pSQL($data['description'], true),
             ),
             'id_product = ' . (int) $id . ' AND id_lang = ' . (int) $this->targetLangId
+            . ' AND id_shop = ' . (int) Context::getContext()->shop->id
         );
 
         Db::getInstance()->update(
