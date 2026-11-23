@@ -3,6 +3,9 @@
   <file source-language="en-US" target-language="es-ES" datatype="plaintext" original="ShopThemeCheckout">
     <body>
       <trans-unit id="1"><source>Tax included</source><target>IVA incluido</target></trans-unit>
+      <trans-unit id="2"><source>Quantity</source><target>Cantidad</target></trans-unit>
+      <trans-unit id="3"><source>Description</source><target>Descripción</target></trans-unit>
+      <trans-unit id="4"><source>Cart</source><target>Carrito</target></trans-unit>
     </body>
   </file>
 </xliff>

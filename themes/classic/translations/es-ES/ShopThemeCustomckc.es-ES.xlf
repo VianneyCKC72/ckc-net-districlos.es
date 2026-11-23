@@ -3,6 +3,46 @@
   <file source-language="fr-FR" target-language="es-ES" datatype="plaintext" original="ShopThemeCustomckc">
     <body>
       <trans-unit id="1"><source>Voir les stocks par magasin</source><target>Ver el stock por tienda</target></trans-unit>
+      <trans-unit id="2"><source>Avis vérifiés</source><target>Opiniones verificadas</target></trans-unit>
+      <trans-unit id="3"><source>avis</source><target>opiniones</target></trans-unit>
+      <trans-unit id="4"><source>Publié le</source><target>Publicado el</target></trans-unit>
+      <trans-unit id="5"><source>suite à une expérience du</source><target>tras una experiencia del</target></trans-unit>
+      <trans-unit id="6"><source>Icone livraison</source><target>Icono de entrega</target></trans-unit>
+      <trans-unit id="7"><source>Livraison</source><target>Entrega</target></trans-unit>
+      <trans-unit id="8"><source>Ce produit est disponible sur notre plateforme logistique, pour une meilleure disponibilité.</source><target>Este producto está disponible en nuestra plataforma logística, para una mejor disponibilidad.</target></trans-unit>
+      <trans-unit id="9"><source>Choisissez votre magasin</source><target>Elija su tienda</target></trans-unit>
+      <trans-unit id="10"><source>Fermer</source><target>Cerrar</target></trans-unit>
+      <trans-unit id="11"><source>Votre code postal</source><target>Su código postal</target></trans-unit>
+      <trans-unit id="12"><source>Liste des magasins</source><target>Lista de tiendas</target></trans-unit>
+      <trans-unit id="13"><source>Retrait disponible</source><target>Recogida disponible</target></trans-unit>
+      <trans-unit id="14"><source>Arrivage en cours</source><target>Llegada de stock en curso</target></trans-unit>
+      <trans-unit id="15"><source>Définir comme favoris</source><target>Marcar como favorita</target></trans-unit>
+      <trans-unit id="16"><source>Favoris</source><target>Favorita</target></trans-unit>
+      <trans-unit id="17"><source>COORDONNEES</source><target>DATOS DE CONTACTO</target></trans-unit>
+      <trans-unit id="18"><source>Clôture rigide</source><target>Valla rígida</target></trans-unit>
+      <trans-unit id="19"><source>Retour</source><target>Volver</target></trans-unit>
+      <trans-unit id="20"><source>Nom du produit ou service évalué</source><target>Nombre del producto o servicio evaluado</target></trans-unit>
+      <trans-unit id="21"><source>Calculé à partir de</source><target>Calculado a partir de</target></trans-unit>
+      <trans-unit id="22"><source>obtenus sur les 12 derniers mois</source><target>obtenidas en los últimos 12 meses</target></trans-unit>
+      <trans-unit id="23"><source>avis depuis le</source><target>opiniones desde el</target></trans-unit>
+      <trans-unit id="24"><source>Avis soumis à un contrôle</source><target>Opiniones sujetas a control</target></trans-unit>
+      <trans-unit id="25"><source>Voir tous les avis</source><target>Ver todas las opiniones</target></trans-unit>
+      <trans-unit id="26"><source>Stock en magasin</source><target>Stock en tienda</target></trans-unit>
+      <trans-unit id="27"><source>Fin de série !</source><target>¡Fin de serie!</target></trans-unit>
+      <trans-unit id="28"><source>Commandez vite, stock bas !</source><target>¡Pida ya, stock bajo!</target></trans-unit>
+      <trans-unit id="29"><source>Victime de son succès</source><target>Víctima de su éxito</target></trans-unit>
+      <trans-unit id="30"><source>Ce produit n'est plus disponible</source><target>Este producto ya no está disponible</target></trans-unit>
+      <trans-unit id="31"><source>Produit épuisé</source><target>Producto agotado</target></trans-unit>
+      <trans-unit id="32"><source>En stock</source><target>En stock</target></trans-unit>
+      <trans-unit id="33"><source>Disponible sous 10 jours</source><target>Disponible en 10 días</target></trans-unit>
+      <trans-unit id="34"><source>Changer de magasin</source><target>Cambiar de tienda</target></trans-unit>
+      <trans-unit id="35"><source>produit(s) en stock</source><target>producto(s) en stock</target></trans-unit>
+      <trans-unit id="36"><source>%qty% en stock national</source><target>%qty% en stock nacional</target></trans-unit>
+      <trans-unit id="37"><source>%qty% produits en stock</source><target>%qty% productos en stock</target></trans-unit>
+      <trans-unit id="38"><source>%qty% en stock</source><target>%qty% en stock</target></trans-unit>
+      <trans-unit id="39"><source>à</source><target>en</target></trans-unit>
+      <trans-unit id="40"><source>Disponible en magasin</source><target>Disponible en tienda</target></trans-unit>
+      <trans-unit id="41"><source>Forte demande : expédition/retrait sous 10 jours</source><target>Alta demanda: envío o recogida en 10 días</target></trans-unit>
     </body>
   </file>
 </xliff>

@@ -5,6 +5,8 @@
       <trans-unit id="1"><source>Accueil</source><target>Inicio</target></trans-unit>
       <trans-unit id="2"><source>Je recherche...</source><target>Estoy buscando…</target></trans-unit>
       <trans-unit id="3"><source>Magasins</source><target>Tiendas</target></trans-unit>
+      <trans-unit id="4"><source>Créer un compte</source><target>Crear una cuenta</target></trans-unit>
+      <trans-unit id="5"><source>Fermer</source><target>Cerrar</target></trans-unit>
     </body>
   </file>
 </xliff>

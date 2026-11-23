@@ -10,6 +10,35 @@
       <trans-unit id="6"><source>votre clôture</source><target>su valla</target></trans-unit>
       <trans-unit id="7"><source>Nos</source><target>Nuestros</target></trans-unit>
       <trans-unit id="8"><source>produits</source><target>productos</target></trans-unit>
+      <trans-unit id="9"><source>Moyens de paiement</source><target>Medios de pago</target></trans-unit>
+      <trans-unit id="10"><source>Tous droits réservés</source><target>Todos los derechos reservados</target></trans-unit>
+      <trans-unit id="11"><source>Agence web ckc-net</source><target>Agencia web ckc-net</target></trans-unit>
+      <trans-unit id="12"><source>Créer un compte</source><target>Crear una cuenta</target></trans-unit>
+      <trans-unit id="13"><source>Suivi de commande</source><target>Seguimiento de pedido</target></trans-unit>
+      <trans-unit id="14"><source>Mentions légales</source><target>Aviso legal</target></trans-unit>
+      <trans-unit id="15"><source>Conditions générales de vente</source><target>Condiciones generales de venta</target></trans-unit>
+      <trans-unit id="16"><source>Blog</source><target>Blog</target></trans-unit>
+      <trans-unit id="17"><source>Nos magasins</source><target>Nuestras tiendas</target></trans-unit>
+      <trans-unit id="18"><source>Carte des installateurs</source><target>Mapa de instaladores</target></trans-unit>
+      <trans-unit id="19"><source>Politique de confidentialité et de cookies</source><target>Política de privacidad y de cookies</target></trans-unit>
+      <trans-unit id="20"><source>A propos</source><target>Quiénes somos</target></trans-unit>
+      <trans-unit id="21"><source>Les offres Districlos</source><target>Las ofertas de Districlos</target></trans-unit>
+      <trans-unit id="22"><source>Offres d'emploi</source><target>Ofertas de empleo</target></trans-unit>
+      <trans-unit id="23"><source>Produits</source><target>Productos</target></trans-unit>
+      <trans-unit id="24"><source>Grillage Rigide</source><target>Malla rígida</target></trans-unit>
+      <trans-unit id="25"><source>Grillage Souple</source><target>Malla flexible</target></trans-unit>
+      <trans-unit id="26"><source>Portail &amp;amp; Portillon</source><target>Portones y puertas</target></trans-unit>
+      <trans-unit id="27"><source>Brise vue &amp;amp; Occultation</source><target>Cubrevistas y ocultación</target></trans-unit>
+      <trans-unit id="28"><source>Gabions</source><target>Gaviones</target></trans-unit>
+      <trans-unit id="29"><source>Configurateur</source><target>Configurador</target></trans-unit>
+      <trans-unit id="30"><source>Promotion</source><target>Promoción</target></trans-unit>
+      <trans-unit id="31"><source>Aide</source><target>Ayuda</target></trans-unit>
+      <trans-unit id="32"><source>FAQ - Foire aux questions</source><target>FAQ - Preguntas frecuentes</target></trans-unit>
+      <trans-unit id="33"><source>Guides de clôture</source><target>Guías de vallado</target></trans-unit>
+      <trans-unit id="34"><source>Contactez-nous</source><target>Contáctenos</target></trans-unit>
+      <trans-unit id="35"><source>Livraison</source><target>Entrega</target></trans-unit>
+      <trans-unit id="36"><source>Vos réalisations</source><target>Sus realizaciones</target></trans-unit>
+      <trans-unit id="37"><source>Modifier vos préférences en matière de cookies</source><target>Modificar sus preferencias de cookies</target></trans-unit>
     </body>
   </file>
 </xliff>

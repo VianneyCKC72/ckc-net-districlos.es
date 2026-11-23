@@ -4,6 +4,12 @@
     <body>
       <trans-unit id="1"><source>Sort by:</source><target>Ordenar por:</target></trans-unit>
       <trans-unit id="2"><source>Tax included</source><target>IVA incluido</target></trans-unit>
+      <trans-unit id="3"><source>Close</source><target>Cerrar</target></trans-unit>
+      <trans-unit id="4"><source>Sort by selection</source><target>Ordenar por selección</target></trans-unit>
+      <trans-unit id="5"><source>Home</source><target>Inicio</target></trans-unit>
+      <trans-unit id="6"><source>Log in to your customer account</source><target>Inicie sesión en su cuenta de cliente</target></trans-unit>
+      <trans-unit id="7"><source>Previous</source><target>Anterior</target></trans-unit>
+      <trans-unit id="8"><source>Next</source><target>Siguiente</target></trans-unit>
     </body>
   </file>
 </xliff>

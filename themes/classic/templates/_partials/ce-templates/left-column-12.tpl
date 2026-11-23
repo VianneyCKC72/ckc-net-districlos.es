@@ -101,7 +101,7 @@
                   <div class="elementor-widget-container">
                     <div class="elementor-text-editor elementor-clearfix">
                       <p>
-                        {if $language.iso_code == 'en'}Specific requirements?{else}Besoin spécifique ?{/if}<br>
+                        {if $language.iso_code == 'en'}Specific requirements?{elseif $language.iso_code == 'es'}¿Necesita algo específico?{else}Besoin spécifique ?{/if}<br>
                         <strong><span class="h3 block-titre">{l s='Demandez votre devis en 30 secondes' d='Shop.Theme.Custommodules'}</span></strong>
                       </p>
                     </div>

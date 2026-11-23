@@ -5,6 +5,12 @@
       <trans-unit id="1"><source>En savoir plus</source><target>Más información</target></trans-unit>
       <trans-unit id="2"><source>Voir le produit</source><target>Ver producto</target></trans-unit>
       <trans-unit id="3"><source>Guide de mesure</source><target>Guía de medidas</target></trans-unit>
+      <trans-unit id="4"><source>Couleurs disponibles</source><target>Colores disponibles</target></trans-unit>
+      <trans-unit id="5"><source>Fabriqué en France</source><target>Fabricado en Francia</target></trans-unit>
+      <trans-unit id="6"><source>Choisissez votre produit</source><target>Elija su producto</target></trans-unit>
+      <trans-unit id="7"><source>Filtres</source><target>Filtros</target></trans-unit>
+      <trans-unit id="8"><source>Outils</source><target>Herramientas</target></trans-unit>
+      <trans-unit id="9"><source>Fermer</source><target>Cerrar</target></trans-unit>
     </body>
   </file>
 </xliff>
