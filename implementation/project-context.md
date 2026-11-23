@@ -30,7 +30,7 @@ Ces points concernent plusieurs lots. Une fiche ne les répète que si elle doit
 
 | Sujet | État |
 |---|---|
-| Domaine | Le cahier client cite vallado-discount.es et Distvallas.es. Le dossier local reste `cloture-discount.es`. Confirmer le domaine canonique, son propriétaire, le DNS et les alias avant l’URL de production, les e-mails et les callbacks. |
+| Domaine | Le domaine canonique retenu est `distvallas.es`. Le préfixe `www`, les alias, le propriétaire, le DNS, les e-mails et les callbacks restent à confirmer. Le développement continue dans `C:\laravel\cloture-discount.es`, sur `http://cloture-discount.es.test/`. |
 | Version | Le code copié est PrestaShop 8.2.0. Le PDF agence vise 8.2.5 et écarte PrestaShop 9. Faire valider la cible avant la migration. |
 | Logistique | Le dépôt Fuente del Jarro / Paterna est envisagé, avec un périmètre d’environ 200 km. Transporteurs des produits longs, barèmes, SAV, horaires, date d’ouverture et extensions nationales restent à confirmer. |
 | Textes | Désigner qui fournit, relit et valide chaque famille. Les textes juridiques espagnols sont fournis ou validés par le client et ses conseils. |
