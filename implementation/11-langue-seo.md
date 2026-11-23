@@ -1,6 +1,6 @@
 # 11 — Langue et SEO
 
-ES-15 livre le castillan et le SEO de lancement. ES-16 traite l’anglais et le catalan, chacun prêt à publier à son rythme. Le périmètre est dans [project-context.md](project-context.md).
+ES-15 livre le castillan et le SEO de lancement. ES-16 traite l’anglais et le catalan, chacun prêt à publier à son rythme. Le périmètre est dans [project-context.md](project-context.md). L’exécution ckctranslate d’ES-15 est détaillée dans [ES-15-traduction.md](ES-15-traduction.md).
 
 ## ES-15 — Livrer le castillan et le SEO de lancement
 
@@ -53,4 +53,4 @@ Pour chaque langue prête à publier : sélecteur, URL par langue, liens interne
 
 ### Décisions ouvertes
 
-Dates et ordre de publication des trois langues, locale anglaise (en-US actuelle ou autre), locale du catalan, chiffrage multilingue et traitement du blog.
+Dates et ordre de publication des trois langues, corpus, relecteurs et validation par langue, locale anglaise (en-US actuelle ou autre), locale du catalan, chiffrage multilingue et traitement du blog. Le résultat du pilote castillan 1267 ne valide pas les autres jobs ni les autres langues.

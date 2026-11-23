@@ -31,3 +31,5 @@ Rejouer un cas simple, un cas avec options, une incompatibilité et une référe
 ### Décisions ouvertes
 
 Jeux de configurations de référence et montants attendus, à fournir par l’équipe métier.
+
+Configuration en fiche : le fonctionnement NEO10 a été cité au point du 23/11/2026. Faire préciser quels produits doivent être configurables dans leur fiche et en quoi cela diffère de ce configurateur général. Tant qu’un changement n’est pas arbitré, le configurateur sur mesure par fiche reste hors V1 et les portails, pergolas et portes de garage restent en fiches standard. Si des produits configurables en fiche entrent en V1, revoir le périmètre de ce lot, le champ `dans_configurateur` du modèle de collecte d’ES-07 et le chiffrage.

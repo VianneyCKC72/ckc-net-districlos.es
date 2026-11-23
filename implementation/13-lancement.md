@@ -14,6 +14,7 @@ ES-11 et ES-12 ont des totaux et des paiements de test. ES-15 a le castillan rel
 
 ### Actions
 
+- [ ] Dater séparément la mise à disposition pour recette, les tests de Kévin, la relecture par l’équipe espagnole et les corrections. Recette au plus tard le 18/12/2026, sens du jalon à confirmer (voir Jalons dans le contexte projet).
 - [ ] Préparer un jeu stable de références, comptes, adresses, règles, paiements de test et totaux attendus. Affecter à chaque scénario un responsable, un résultat, une preuve et un ticket en cas d’écart.
 - [ ] Rejouer la matrice ci-dessous, d’abord sur mobile, puis sur desktop. Vérifier les actions administratives après chaque achat.
 - [ ] Classer les défauts qui bloquent une vente, un paiement, un document ou la confidentialité. Corriger, puis retester le scénario et ses dépendances. Recueillir le feu vert sur la version candidate.
@@ -63,7 +64,7 @@ La commande de contrôle convenue est traitée dans le back-office et ses notifi
 
 ### Décisions ouvertes
 
-Date d’ouverture et personne de permanence, au moment du feu vert logistique et commercial.
+Date d’ouverture et personne de permanence, au moment du feu vert logistique et commercial. La livraison est visée à la mi-janvier 2027 ; le jour du passage en production reste distinct et à confirmer, sans engagement au 1er janvier.
 
 ## ES-20 — Stabiliser et suivre les résultats
 
@@ -80,7 +81,7 @@ ES-19 est en production. Les offres non vendues, comme la pose, ne deviennent un
 - [ ] Suivre les erreurs applicatives, les paiements en anomalie, les abandons aux frais de port, les recherches sans résultat, les liens cassés, l’indexation et les performances mobiles.
 - [ ] Définir la source, le propriétaire et la périodicité de chaque indicateur : trafic qualifié, conversion, panier moyen, volume et note des avis, retours et réclamations. N’ajouter le taux de commande avec pose que si une offre de pose vendue existe.
 - [ ] Vérifier les premières opérations de l’équipe : ajout manuel d’un produit, campagne, devis, acompte, facture, réponse SAV et publication éditoriale.
-- [ ] Prioriser les corrections de lancement. Placer l’extension nationale, le sur-mesure par fiche, les interconnexions éventuelles et l’anglais différé dans une liste d’évolutions, avec une décision et un chiffrage propres.
+- [ ] Prioriser les corrections de lancement. Placer l’extension nationale, le sur-mesure par fiche, les interconnexions éventuelles et une langue publiée après le lancement dans une liste d’évolutions, avec une décision et un chiffrage propres.
 
 ### Recette
 

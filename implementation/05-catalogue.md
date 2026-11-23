@@ -15,7 +15,7 @@ ES-06 a le thème intégré. L’assortiment, les tarifs et les médias autoris�
 ### Actions
 
 - [ ] Mapper les catégories françaises vers Vallas y paneles rígidos, Mallas de simple/triple torsión, Postes, Puertas y portillos et Accesorios. Placer les portails, pergolas et portes de garage retenus. Faire valider le menu et les libellés.
-- [ ] Préparer un échantillon par famille avant la reprise en volume. Contrôler références, attributs, dimensions, unités, RAL, matériaux, prix, stock, images, catégories et déclinaison par défaut.
+- [ ] Préparer un échantillon par famille avant la reprise en volume. Contrôler références, attributs, dimensions, unités, RAL, matériaux, prix, stock, images, catégories et déclinaison par défaut. Le catalogue pilote réel est attendu de Kévin dans le modèle de collecte `es-07-catalogue-pilote.xlsx` (fichier local, non versionné à ce jour). Si le modèle pro évolue (ES-11), revoir les colonnes `prix_pro_ht_eur` et `groupe_client`.
 - [ ] Intégrer schémas, PDF, notices, tutoriels, conseils, FAQ produits et guide produit en panneau latéral. Vérifier le rendu lorsqu’un contenu manque.
 - [ ] Configurer Advanced Pack, Multi Accessoires Pro et Produits dynamiques. Documenter les associations. Tester quantité, disponibilité et détail des lignes panier.
 - [ ] Faire valider le lot pilote, puis contrôler volumes, doublons, produits orphelins et médias après l’intégration globale.
@@ -26,7 +26,7 @@ Depuis une catégorie, un client choisit une variante disponible, consulte son g
 
 ### Décisions ouvertes
 
-Arborescence et libellés définitifs, à valider avec le client sur l’échantillon.
+Arborescence et libellés définitifs, à valider avec le client sur l’échantillon. Produits à configurer dans leur fiche : voir ES-09.
 
 ## ES-08 — Mettre en place menu, recherche et facettes
 

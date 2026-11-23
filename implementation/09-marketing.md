@@ -16,8 +16,9 @@ ES-06 a les emplacements d’accueil et de CMS. ES-11 a les groupes clients util
 
 - [ ] Répertorier les emplacements du bandeau permanent et de la barre de promotion. Vérifier si Promo Banner et le configurateur de campagnes couvrent le même emplacement avant de les intégrer ensemble.
 - [ ] Reprendre les campagnes : groupe cible, période, montant et conditions, en-tête, CMS, catégorie, devis et page promo. Configurer Countdown Setter, le fuseau commercial et la fin de campagne. Reprendre Ever Popup.
-- [ ] Configurer SMS Opt-in et Connectif avec les consentements, l’audience et le compte espagnol. Tester l’inscription, le refus, la désinscription et les exclusions.
-- [ ] Choisir le prestataire d’avis vérifiés. Mettre en place la collecte après achat, l’affichage de la note et du volume, et la page d’avis. Attribuer au SAV la réponse aux avis positifs et négatifs.
+- [ ] Configurer SMS Opt-in et Connectif avec les consentements, l’audience et le compte espagnol. Tester l’inscription, le refus, la désinscription et les exclusions. Kévin doit fournir la boutique Connectif adaptée au nouveau site : cette dépendance bloque seulement la configuration et la recette Connectif.
+- [ ] Chatbot : dupliquer la solution actuelle pour le domaine espagnol, avec une instance par domaine. Préparer le corpus de fiches et d’articles et les bonnes URL. Recetter les liens dans chaque langue publiée. Le remplacement par une IA interne reste une piste groupe.
+- [ ] Avis : l’intention est de centraliser et de réutiliser l’existant. Choisir le prestataire d’avis vérifiés. Mettre en place la collecte après achat, l’affichage de la note et du volume, et la page d’avis. Attribuer au SAV la réponse aux avis positifs et négatifs.
 - [ ] Adapter CKC Réalisations : photos autorisées, descriptifs espagnols et liens vers les produits. Rendre claire la provenance des avis et des réalisations affichés.
 
 ### Recette
@@ -26,4 +27,4 @@ Une campagne professionnelle respecte sa période et son audience. Un visiteur q
 
 ### Décisions ouvertes
 
-Prestataire d’avis. Compte Connectif et finalité des SMS. Emplacement unique si deux modules ciblent le même bandeau.
+Prestataire d’avis et modalités de centralisation. Compte Connectif et finalité des SMS. Emplacement unique si deux modules ciblent le même bandeau. Comportement du chatbot en anglais et en catalan.
