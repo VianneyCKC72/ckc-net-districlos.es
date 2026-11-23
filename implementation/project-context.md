@@ -22,7 +22,7 @@ Boutique PrestaShop espagnole indépendante, issue de cloture-discount.fr. March
 
 ## Hors V1
 
-Flux automatiques ERP, Neo10/Neodis, Divalto, Hotspot et marketplaces. Configurateur avancé sur mesure par fiche. La présence de produits de la gamme Neo10 au catalogue reste possible. L’anglais et le SEO multilingue sont une option.
+Flux automatiques ERP, Neo10/Neodis, Divalto, Hotspot et marketplaces. Configurateur avancé sur mesure par fiche. La présence de produits de la gamme Neo10 au catalogue reste possible. Le SEO multilingue suit ES-16.
 
 ## Arbitrages ouverts
 
@@ -35,11 +35,11 @@ Ces points concernent plusieurs lots. Une fiche ne les répète que si elle doit
 | Logistique | Le dépôt Fuente del Jarro / Paterna est envisagé, avec un périmètre d’environ 200 km. Transporteurs des produits longs, barèmes, SAV, horaires, date d’ouverture et extensions nationales restent à confirmer. |
 | Textes | Désigner qui fournit, relit et valide chaque famille. Les textes juridiques espagnols sont fournis ou validés par le client et ses conseils. |
 | Paiements | Bizum dépend de la banque et d’un module compatible. Un paiement fractionné, son module et sa configuration sont hors estimation. Les contrats, commissions et abonnements prestataires sont à la charge du client. |
-| Anglais | Option. Tant qu’elle n’est pas commandée, aucun sélecteur ni lien ne mène à une version incomplète. |
+| Langues | Décision confirmée : distvallas.es proposera le castillan (es), l’anglais (en) et le catalan (ca). Le français reste la source de travail interne. Validation du corpus ES en cours : seul le pilote `product_description` du produit 1267 a été exécuté, et sa relecture a relevé des corrections. Dates et ordre de publication des trois langues à confirmer. Tant qu’une langue n’est pas validée, aucun sélecteur ni lien ne mène à une version incomplète. |
 
 ## Chiffrage
 
-Le PDF agence, pages 11 à 13, indique 78 jours-personne, plus 15 jours si l’option multilingue est retenue. La ligne Dealt de 5 jours est exclue. Ne pas additionner ce chiffrage aux lots des fiches. Le planning client (cadrage, développement, recette, lancement) reste indicatif et se cale sur les validations, les textes, les transporteurs et les accès bancaires.
+Le PDF agence, pages 11 à 13, indique 78 jours-personne, plus 15 jours si l’option multilingue est retenue (chiffrage historique ; son applicabilité aux trois langues es, en et ca reste à confirmer). La ligne Dealt de 5 jours est exclue. Ne pas additionner ce chiffrage aux lots des fiches. Le planning client (cadrage, développement, recette, lancement) reste indicatif et se cale sur les validations, les textes, les transporteurs et les accès bancaires.
 
 ## Sources
 

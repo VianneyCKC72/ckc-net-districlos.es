@@ -27,7 +27,7 @@ ES-01, dans [01-socle.md](01-socle.md).
 | [08-tunnel.md](08-tunnel.md) | ES-11, ES-12 | Livraison, IVA, pros, devis, paiements et factures. |
 | [09-marketing.md](09-marketing.md) | ES-13 | Campagnes, consentements et avis. |
 | [10-blog.md](10-blog.md) | ES-14 | Blog WordPress. |
-| [11-langue-seo.md](11-langue-seo.md) | ES-15, ES-16 | Castillan, SEO, anglais si commandé. |
+| [11-langue-seo.md](11-langue-seo.md) | ES-15, ES-16 | Castillan et SEO ; anglais et catalan. |
 | [12-performance.md](12-performance.md) | ES-17 | Mesures et corrections. |
 | [13-lancement.md](13-lancement.md) | ES-18, ES-19, ES-20 | Recette, production et stabilisation. |
 

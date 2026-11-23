@@ -1,6 +1,6 @@
 # ES-15 — Préparer et traduire Distvallas en castillan avec CKC Translate
 
-Fiche d’exécution complémentaire à 11 — Langue et SEO. Boutique de travail : cloture-discount.es.test. Domaine de lancement retenu : distvallas.es. L’anglais relève d’ES-16.
+Fiche d’exécution complémentaire à 11 — Langue et SEO. Boutique de travail : cloture-discount.es.test. Domaine de lancement retenu : distvallas.es. L’anglais et le catalan relèvent d’ES-16. Le pilote ES (produit 1267, `product_description`) reste le socle ; sa relecture a relevé des corrections, la validation du corpus ES est en cours.
 
 Constat du 23 novembre 2026, base locale `districlos_es_local`, préfixe `ps_`. **Pilote FR → ES réalisé sur le seul produit 1267** (`product_description`, boutique 1). Le reste du catalogue n’est pas traité : les phases 3 et 5 restent ouvertes. Texte à faire relire par le relecteur hispanophone avant toute extension. Chaque phase peut servir de tâche Cursor indépendante.
 
