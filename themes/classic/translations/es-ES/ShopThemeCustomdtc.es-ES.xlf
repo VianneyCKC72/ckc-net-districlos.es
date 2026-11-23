@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="fr-FR" target-language="es-ES" datatype="plaintext" original="ShopThemeCustomdtc">
+    <body>
+      <trans-unit id="1"><source>Une question sur le produit ?</source><target>¿Alguna pregunta sobre el producto?</target></trans-unit>
+      <trans-unit id="2"><source>Posez votre question</source><target>Haga su pregunta</target></trans-unit>
+      <trans-unit id="3"><source>Voir le produit</source><target>Ver producto</target></trans-unit>
+      <trans-unit id="4"><source>Réinitialiser tous les filtres</source><target>Restablecer todos los filtros</target></trans-unit>
+    </body>
+  </file>
+</xliff>

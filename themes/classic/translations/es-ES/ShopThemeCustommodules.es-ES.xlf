@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="fr-FR" target-language="es-ES" datatype="plaintext" original="ShopThemeCustommodules">
+    <body>
+      <trans-unit id="1"><source>Demandez votre devis en 30 secondes</source><target>Pida su presupuesto en 30 segundos</target></trans-unit>
+      <trans-unit id="2"><source>Devis</source><target>Presupuesto</target></trans-unit>
+      <trans-unit id="3"><source>Espace Pro</source><target>Espacio Pro</target></trans-unit>
+      <trans-unit id="4"><source>Magasins</source><target>Tiendas</target></trans-unit>
+      <trans-unit id="5"><source>Mon compte</source><target>Mi cuenta</target></trans-unit>
+      <trans-unit id="6"><source>Voir le produit</source><target>Ver producto</target></trans-unit>
+      <trans-unit id="7"><source>Panier</source><target>Carrito</target></trans-unit>
+      <trans-unit id="8"><source>Estimez vos frais de livraison</source><target>Calcule sus gastos de envío</target></trans-unit>
+      <trans-unit id="9"><source>Configurez votre clôture</source><target>Configure su valla</target></trans-unit>
+      <trans-unit id="10"><source>En savoir plus</source><target>Más información</target></trans-unit>
+      <trans-unit id="11"><source>Réinitialiser tous les filtres</source><target>Restablecer todos los filtros</target></trans-unit>
+    </body>
+  </file>
+</xliff>

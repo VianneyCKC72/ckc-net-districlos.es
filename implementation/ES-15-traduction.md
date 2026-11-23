@@ -102,3 +102,5 @@ Obtenir la validation native et commerciale des pages prioritaires, et celle des
 ## Recette
 
 23 novembre 2026 : ckctranslate 2.17.8 actif sur les boutiques 1 et 2 ; langue de travail `fr` (id 3, inactive, 404 en vitrine) ; produit 1267 traduit en castillan, file à un élément, un appel, statut `success`, rendu 200 sans reste français, boutique 2, `fr` et `en` intactes. Non fait : relecture native, reprise, passage BO, catégorie et SEO.
+
+23 novembre 2026 : aperçu ES du parcours accueil, mégamenu, catégorie 153, fiche 1267 ; libellés de thème en 	hemes/classic/translations/es-ES/ (11 fichiers XLF), mégamenu, catégories 153 et 3, nom et méta du produit 1267 et réassurance mis à jour en base ; boutique 2, r, en et description ES du 1267 inchangées (empreintes avant/après identiques). Restent en français : bandeau et promotions, en-tête injecté par le test A/B, accueil Creative Elements, filtres, autres produits, pied de page. Non fait : relecture native des termes.
