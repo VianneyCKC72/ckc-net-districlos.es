@@ -501,3 +501,6 @@ themes/classic/assets/css/theme.css
 themes/classic/assets/js/theme.js
 /fix_*.php
 /fix_configurateur.php
+
+# Accès locaux, hors dépôt
+.env
