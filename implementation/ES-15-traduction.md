@@ -41,7 +41,7 @@ Fonctionnement vérifié dans le runner pour `product_description` :
 - Filtre `ids` : `getFilteredSql` ajoute `id_product IN (...)` seulement si le type est `ids` et la liste non vide ; sinon tout le catalogue actif (720 produits). Ce SQL ne sert qu’à créer `product_desc_e{employé}_s{boutique}_items.json`. Un fichier présent n’est pas recalculé sans réinitialisation. Le lot et le rechargement automatique enchaînent toute la file : seule une file vérifiée à un élément borne l’essai.
 - Champs manquants seulement : la file retient le produit si `description` ou `description_short` est vide ou identique à la source ; il n’est ignoré que si les deux champs sont remplis et différents après `strip_tags`. L’écriture remplace les deux champs : un résumé déjà en castillan serait écrasé si la description est encore française. Aucun historique de succès ne protège ce job.
 - La langue cible n’est nommée nulle part dans le code : elle vient du prompt global, du prompt du job et du pays. Les réglages d’origine (US, mots-clés anglais) risquaient de produire de l’anglais.
-- Défaut corrigé : l’`UPDATE` de `product_lang` n’était pas filtré par `id_shop` et aurait modifié aussi la ligne es de la boutique 2. Correctif d’une ligne dans `runProductDescription`, sur la branche `feature/es-15-ckctranslate-shop-scope` (worktree dédié, commit local, non fusionné). Les autres jobs gardent le défaut (par exemple `product_seo`).
+- Défaut corrigé : l’`UPDATE` de `product_lang` n’était pas filtré par `id_shop` et aurait modifié aussi la ligne es de la boutique 2. Correctif d’une ligne dans `runProductDescription`, intégré sur `dev` au commit `504f26fda` (branche `feature/es-15-ckctranslate-shop-scope`). Les autres jobs gardent le défaut (par exemple `product_seo`).
 
 Ton, glossaire et prompt global restent à faire valider par le relecteur hispanophone. Contrôler le résultat après normalisation.
 
@@ -82,7 +82,7 @@ Limites et suites :
 
 - Relecture en castillan par le relecteur ES non faite. Le glossaire est provisoire. Les URL internes (`/3-cloture-rigide`) et le slug du produit restent en français : traitement SEO à part.
 - Reprise avec le même périmètre non testée. D’après le runner, 1267 n’est plus éligible : les deux champs cibles sont remplis et différents de la source, donc hors file et ignoré s’il y était. Confirmé en rejouant le SQL d’éligibilité du runner : 0 ligne. Une description laissée vide ou identique au français serait retraitée, et le résumé relu avec elle.
-- Passage par le BO non essayé. Le correctif `id_shop` n’est pas encore dans `dev` : un lancement par le BO avant fusion écrirait aussi la boutique 2.
+- Correctif intégré sur `dev` au commit `504f26fda`. Le pilote a été exécuté en CLI sur la boutique 1. Le lancement depuis le BO reste à tester.
 - Valider séparément une catégorie et un job SEO avant d’élargir.
 
 Désigner le relecteur ES et choisir une copie de recette isolée des autres chats avant la vague suivante. Après accord, lancer d’abord la reprise du même périmètre, puis une catégorie et un job SEO.
