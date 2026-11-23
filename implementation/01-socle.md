@@ -51,6 +51,8 @@ ES-00 terminé : le dossier est sur `dev` et suit le dépôt espagnol. Valider c
 
 Un développeur repart des prérequis documentés et ouvre la boutique et le back-office locaux. Une action sur le catalogue local reste locale.
 
+Mégamenu : « Grillage Rigide au détail » → `/153-grillage-rigide-au-detail`, HTTP 200, H1 « Grillage rigide au détail », 20 produits. L’entrée exacte « Grillage rigide » est absente. Panier : une unité de PNX172BV (produit 1267, Brico+, Vert 6005, 1m73) à 31,40 € TTC sur la fiche et au panier. Back-office : formulaire AdminLogin affiché ; consultation de PNX172BV encore à faire.
+
 ### Décisions ouvertes
 
 Emplacement du dump et des médias. Origine de `composer.json` et de `composer.lock`, absents du commit copié.
