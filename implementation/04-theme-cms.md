@@ -21,9 +21,19 @@ ES-03 a les trois maquettes approuvées. ES-05 a une copie nettoyée. La page po
 - [ ] Module maison de formulaire et devis, porté par Vianney. Vérifier la disponibilité du développement de La Belle Bouteille envisagé en réutilisation. Comparer les deux solutions sur un devis représentatif avant la bascule. Si le formulaire est remplacé, revoir les contenus traduits (ES-15), le tracking et les notifications. Une duplication sur le site français reste une possibilité ultérieure.
 - [ ] Mettre en place, pour les formulaires retenus, Contact Form Ultimate ou le module maison selon la comparaison. Vérifier destinataires, confirmation et erreurs. Intégrer les textes validés : CGV, mentions société, confidentialité, cookies, retours et rétractation. Soumettre au client les références RGPD/LOPD et le délai de 14 jours évoqués dans le cahier client.
 
+### Constat devis
+
+- Demande libre depuis l’en-tête, le menu mobile ou la colonne CMS : le lien `opartdevis/simplequotation` affiche un Typeform intégré par le thème (`themes/classic/modules/opartdevis/views/templates/front/ps17/simplequotation.tpl`). La route Op’art répond en 404 en local : module inscrit en base, fichiers absents. Définition du formulaire à obtenir.
+- Devis créé depuis le panier au paiement : option « Créer un devis » visible dans `checkout/_partials/steps/payment.tpl` et `_dev/js/modules/opartdevis.js`. Traitement PHP à vérifier. Reprise dans le module maison à arbitrer.
+- « Contactez-nous » : formulaire distinct, seul formulaire d’`ets_cfultimate`.
+- Les réglages d’e-mail et de PDF relevés (`OPARTDEVIS_*`, e-mails fr et en du thème) sont ceux d’Op’art. Le destinataire réel du Typeform, ses notifications, ses intégrations et son tracking restent inconnus.
+
 ### Recette
 
 Un administrateur modifie un bloc de l’accueil et une page CMS. Un message de test arrive au destinataire prévu. Les contenus et les contacts affichés correspondent aux validations.
+
+- Demande libre : rejouer un même devis dans l’aperçu Typeform et dans le module maison ; comparer les questions, les champs obligatoires et les embranchements.
+- Devis panier, si ce parcours est retenu : partir d’un même panier ; comparer le produit, la déclinaison et la quantité repris dans le devis.
 
 ### Décisions ouvertes
 
