@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="fr-FR" target-language="ca-ES" datatype="plaintext" original="ShopThemeCustomcheckout">
+    <body>
+      <trans-unit id="1"><source>Connexion</source><target>Iniciar sesión</target></trans-unit>
+      <trans-unit id="2"><source>Créer un compte</source><target>Crear una cuenta</target></trans-unit>
+    </body>
+  </file>
+</xliff>

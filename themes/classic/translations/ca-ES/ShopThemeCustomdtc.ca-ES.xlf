@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="fr-FR" target-language="ca-ES" datatype="plaintext" original="ShopThemeCustomdtc">
+    <body>
+      <trans-unit id="1"><source>Une question sur le produit ?</source><target>¿Alguna pregunta sobre el producto?</target></trans-unit>
+      <trans-unit id="2"><source>Posez votre question</source><target>Haga su pregunta</target></trans-unit>
+      <trans-unit id="3"><source>Voir le produit</source><target>Ver producto</target></trans-unit>
+      <trans-unit id="4"><source>Réinitialiser tous les filtres</source><target>Restablecer todos los filtros</target></trans-unit>
+      <trans-unit id="5"><source>Quel sont les délais de livraison ?</source><target>¿Cuáles son los plazos de entrega?</target></trans-unit>
+      <trans-unit id="6"><source>Ouvrir l’assistant</source><target>Abrir el asistente</target></trans-unit>
+      <trans-unit id="7"><source>En ligne</source><target>En línea</target></trans-unit>
+      <trans-unit id="8"><source>Fermer</source><target>Cerrar</target></trans-unit>
+      <trans-unit id="9"><source>Il peut arriver que l’IA fasse des erreurs.</source><target>La IA puede cometer errores.</target></trans-unit>
+      <trans-unit id="10"><source>Votre message</source><target>Su mensaje</target></trans-unit>
+      <trans-unit id="11"><source>Posez votre question…</source><target>Haga su pregunta…</target></trans-unit>
+      <trans-unit id="12"><source>Envoyer</source><target>Enviar</target></trans-unit>
+      <trans-unit id="13"><source>jours</source><target>días</target></trans-unit>
+      <trans-unit id="14"><source>minutes</source><target>minutos</target></trans-unit>
+      <trans-unit id="15"><source>Fin dans</source><target>Termina en</target></trans-unit>
+      <trans-unit id="16"><source>Retour</source><target>Volver</target></trans-unit>
+      <trans-unit id="17"><source>Utile</source><target>Útil</target></trans-unit>
+      <trans-unit id="18"><source>Pas utile</source><target>No útil</target></trans-unit>
+      <trans-unit id="19"><source>Merci pour votre avis</source><target>Gracias por su opinión</target></trans-unit>
+    </body>
+  </file>
+</xliff>

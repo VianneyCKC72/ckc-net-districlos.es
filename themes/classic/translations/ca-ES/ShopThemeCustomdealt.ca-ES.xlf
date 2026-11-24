@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="fr-FR" target-language="ca-ES" datatype="plaintext" original="ShopThemeCustomdealt">
+    <body>
+      <trans-unit id="1"><source>Veuillez saisir un code postal.</source><target>Introduzca un código postal.</target></trans-unit>
+      <trans-unit id="2"><source>Informations manquantes.</source><target>Faltan datos.</target></trans-unit>
+      <trans-unit id="3"><source>Configuration manquante.</source><target>Falta la configuración.</target></trans-unit>
+      <trans-unit id="4"><source>Détails des conditions du service</source><target>Detalles de las condiciones del servicio</target></trans-unit>
+      <trans-unit id="5"><source>Besoin d'une pose ?</source><target>¿Necesita instalación?</target></trans-unit>
+      <trans-unit id="6"><source>Voir nos kits</source><target>Ver nuestros kits</target></trans-unit>
+    </body>
+  </file>
+</xliff>

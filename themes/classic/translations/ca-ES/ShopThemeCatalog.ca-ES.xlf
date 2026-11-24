@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="ca-ES" datatype="plaintext" original="ShopThemeCatalog">
+    <body>
+      <trans-unit id="1"><source>Search</source><target>Buscar</target></trans-unit>
+      <trans-unit id="2"><source>Relevance</source><target>Relevancia</target></trans-unit>
+      <trans-unit id="3"><source>Price, low to high</source><target>Precio, de menor a mayor</target></trans-unit>
+      <trans-unit id="4"><source>Price, high to low</source><target>Precio, de mayor a menor</target></trans-unit>
+      <trans-unit id="5"><source>Name, A to Z</source><target>Nombre, de A a Z</target></trans-unit>
+      <trans-unit id="6"><source>Name, Z to A</source><target>Nombre, de Z a A</target></trans-unit>
+      <trans-unit id="7"><source>Product Details</source><target>Detalles del producto</target></trans-unit>
+      <trans-unit id="8"><source>Attachments</source><target>Archivos adjuntos</target></trans-unit>
+      <trans-unit id="9"><source>Description</source><target>Descripción</target></trans-unit>
+      <trans-unit id="10"><source>Brand</source><target>Marca</target></trans-unit>
+      <trans-unit id="11"><source>Reference</source><target>Referencia</target></trans-unit>
+      <trans-unit id="12"><source>Data sheet</source><target>Ficha técnica</target></trans-unit>
+      <trans-unit id="13"><source>Condition</source><target>Estado</target></trans-unit>
+      <trans-unit id="14"><source>Quantity</source><target>Cantidad</target></trans-unit>
+      <trans-unit id="15"><source>There are %product_count% products.</source><target>Hay %product_count% productos.</target></trans-unit>
+      <trans-unit id="16"><source>There is 1 product.</source><target>Hay 1 producto.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

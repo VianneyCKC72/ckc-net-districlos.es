@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="fr-FR" target-language="ca-ES" datatype="plaintext" original="ShopThemeCustommodules">
+    <body>
+      <trans-unit id="1"><source>Demandez votre devis en 30 secondes</source><target>Pida su presupuesto en 30 segundos</target></trans-unit>
+      <trans-unit id="2"><source>Devis</source><target>Presupuesto</target></trans-unit>
+      <trans-unit id="3"><source>Espace Pro</source><target>Espacio Pro</target></trans-unit>
+      <trans-unit id="4"><source>Magasins</source><target>Tiendas</target></trans-unit>
+      <trans-unit id="5"><source>Mon compte</source><target>Mi cuenta</target></trans-unit>
+      <trans-unit id="6"><source>Voir le produit</source><target>Ver producto</target></trans-unit>
+      <trans-unit id="7"><source>Panier</source><target>Carrito</target></trans-unit>
+      <trans-unit id="8"><source>Estimez vos frais de livraison</source><target>Calcule sus gastos de envío</target></trans-unit>
+      <trans-unit id="9"><source>Configurez votre clôture</source><target>Configure su valla</target></trans-unit>
+      <trans-unit id="10"><source>En savoir plus</source><target>Más información</target></trans-unit>
+      <trans-unit id="11"><source>Réinitialiser tous les filtres</source><target>Restablecer todos los filtros</target></trans-unit>
+      <trans-unit id="12"><source>Connexion</source><target>Iniciar sesión</target></trans-unit>
+      <trans-unit id="13"><source>Voir notre sélection de produits !</source><target>¡Vea nuestra selección de productos!</target></trans-unit>
+      <trans-unit id="14"><source>camion</source><target>camión</target></trans-unit>
+      <trans-unit id="15"><source>Accessoires</source><target>Accesorios</target></trans-unit>
+      <trans-unit id="16"><source>Avis</source><target>Opiniones</target></trans-unit>
+      <trans-unit id="17"><source>Couleurs disponibles</source><target>Colores disponibles</target></trans-unit>
+      <trans-unit id="18"><source>Espace pro</source><target>Espacio pro</target></trans-unit>
+      <trans-unit id="19"><source>Page de de demande de Devis</source><target>Página de solicitud de presupuesto</target></trans-unit>
+      <trans-unit id="20"><source>Consultez nos magasins</source><target>Consulte nuestras tiendas</target></trans-unit>
+      <trans-unit id="21"><source>Configurez votre clôture, très simplement.</source><target>Configure su valla, de forma muy sencilla.</target></trans-unit>
+      <trans-unit id="22"><source>Je configure ma clôture</source><target>Configuro mi valla</target></trans-unit>
+      <trans-unit id="23"><source>Grillages rigides</source><target>Mallas rígidas</target></trans-unit>
+      <trans-unit id="24"><source>Livraison</source><target>Entrega</target></trans-unit>
+      <trans-unit id="25"><source>Cette simulation prend en compte les produits dans votre panier (ex : produits avec plus-value de transport). Pour confirmer un choix de livraison, vous devez aller jusqu'à l'étape "transport" en appuyant sur le bouton "passer commande".</source><target>Esta simulación tiene en cuenta los productos de su carrito (p. ej., productos con recargo de transporte). Para confirmar una opción de entrega, debe llegar hasta el paso «transporte» pulsando el botón «tramitar pedido».</target></trans-unit>
+      <trans-unit id="26"><source>Renseignez votre code postal</source><target>Indique su código postal</target></trans-unit>
+      <trans-unit id="27"><source>Ex : 75000</source><target>Ej.: 75000</target></trans-unit>
+      <trans-unit id="28"><source>Transporteur</source><target>Transportista</target></trans-unit>
+      <trans-unit id="29"><source>Informations et délais moyens</source><target>Información y plazos medios</target></trans-unit>
+      <trans-unit id="30"><source>Il n'y a aucun choix de livraison pour le code postal renseigné</source><target>No hay ninguna opción de entrega para el código postal indicado</target></trans-unit>
+      <trans-unit id="31"><source>Livraison à domicile</source><target>Entrega a domicilio</target></trans-unit>
+      <trans-unit id="32"><source>1. Estimez vos frais de livraison</source><target>1. Calcule sus gastos de envío</target></trans-unit>
+      <trans-unit id="33"><source>Prix de livraison</source><target>Precio de entrega</target></trans-unit>
+      <trans-unit id="34"><source>2. Choix de la livraison</source><target>2. Elección de la entrega</target></trans-unit>
+      <trans-unit id="35"><source>Certains produits lourds tels que les plaques de soubassement en béton engendrent une majoration des frais de livraison. Veuillez estimer vos frais de port pour en connaître le montant.</source><target>Algunos productos pesados, como las placas de zócalo de hormigón, conllevan un recargo en los gastos de entrega. Calcule sus gastos de envío para conocer el importe.</target></trans-unit>
+      <trans-unit id="36"><source>3. Planifiez votre livraison</source><target>3. Programe su entrega</target></trans-unit>
+      <trans-unit id="37"><source>Prenez rendez-vous directement avec nos équipes. Choisissez une date et une heure spécifique afin d'être présent lors de la livraison.</source><target>Concierte una cita directamente con nuestros equipos. Elija una fecha y una hora concretas para estar presente durante la entrega.</target></trans-unit>
+      <trans-unit id="38"><source>4. Délai de livraison</source><target>4. Plazo de entrega</target></trans-unit>
+      <trans-unit id="39"><source>Si vous avez choisi la livraison par notre magasin le plus proche, le délai est d'environ de 10 à 15 jours ouvrés (sauf exception).</source><target>Si ha elegido la entrega por nuestra tienda más cercana, el plazo es de aproximadamente 10 a 15 días laborables (salvo excepciones).</target></trans-unit>
+      <trans-unit id="40"><source>5. Suivi de la commande</source><target>5. Seguimiento del pedido</target></trans-unit>
+      <trans-unit id="41"><source>Un e-mail est envoyé à chaque étape du traitement de votre commande. De plus, vous avez l'œil sur le suivi directement dans votre espace client.</source><target>Se envía un correo electrónico en cada etapa de la tramitación de su pedido. Además, puede seguirlo directamente en su área de cliente.</target></trans-unit>
+      <trans-unit id="42"><source>Retour au produit</source><target>Volver al producto</target></trans-unit>
+      <trans-unit id="43"><source>Icone livraison</source><target>Icono de entrega</target></trans-unit>
+      <trans-unit id="44"><source>Sous 10 jours.</source><target>En 10 días.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

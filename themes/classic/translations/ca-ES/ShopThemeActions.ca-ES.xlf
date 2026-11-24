@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="ca-ES" datatype="plaintext" original="ShopThemeActions">
+    <body>
+      <trans-unit id="1"><source>Sign in</source><target>Iniciar sesión</target></trans-unit>
+      <trans-unit id="2"><source>Add to cart</source><target>Añadir al carrito</target></trans-unit>
+      <trans-unit id="3"><source>Download</source><target>Descargar</target></trans-unit>
+      <trans-unit id="4"><source>Quantity</source><target>Cantidad</target></trans-unit>
+      <trans-unit id="5"><source>Filter</source><target>Filtrar</target></trans-unit>
+      <trans-unit id="6"><source>Checkout</source><target>Finalizar compra</target></trans-unit>
+      <trans-unit id="7"><source>Previous</source><target>Anterior</target></trans-unit>
+      <trans-unit id="8"><source>Next</source><target>Siguiente</target></trans-unit>
+      <trans-unit id="9"><source>Show</source><target>Mostrar</target></trans-unit>
+    </body>
+  </file>
+</xliff>
