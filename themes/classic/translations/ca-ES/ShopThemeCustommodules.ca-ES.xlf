@@ -46,6 +46,7 @@
       <trans-unit id="42"><source>Retour au produit</source><target>Volver al producto</target></trans-unit>
       <trans-unit id="43"><source>Icone livraison</source><target>Icono de entrega</target></trans-unit>
       <trans-unit id="44"><source>Sous 10 jours.</source><target>En 10 días.</target></trans-unit>
+      <trans-unit id="45"><source>Menu</source><target>Menú</target></trans-unit>
     </body>
   </file>
 </xliff>

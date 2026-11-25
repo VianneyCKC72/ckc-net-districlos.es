@@ -39,7 +39,7 @@
                 {else}
                     <img class="logo img-fluid" src="{$ckc_mm_logo}" alt="Districlos" width="40" height="40" loading="lazy">
                 {/if}
-                <span class="txt-logo-mobile">Menu</span>
+                <span class="txt-logo-mobile">{l s='Menu' d='Shop.Theme.Custommodules'}</span>
             </a>
             <div class="pull-right">
                 <span class="mm_menus_back">
@@ -109,7 +109,7 @@
                                         {else}
                                             <img class="logo img-fluid" src="{$ckc_mm_logo}" alt="Districlos" width="40" height="40" loading="lazy">
                                         {/if}
-                                        <span class="txt-logo-mobile">Menu</span>
+                                        <span class="txt-logo-mobile">{l s='Menu' d='Shop.Theme.Custommodules'}</span>
                                     </a>
                                 </div>
                                 <div class="pull-right">
@@ -179,7 +179,7 @@
                                                             {else}
                                                                 <img class="logo img-fluid" src="{$ckc_mm_logo}" alt="Districlos" width="40" height="40" loading="lazy">
                                                             {/if}
-                                                            <span class="txt-logo-mobile">Menu</span>
+                                                            <span class="txt-logo-mobile">{l s='Menu' d='Shop.Theme.Custommodules'}</span>
                                                         </a>
                                                     </div>
                                                     <div class="pull-right">
