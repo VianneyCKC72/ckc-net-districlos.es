@@ -62,7 +62,9 @@ class Ckc_Stores_Stock extends Module
             'ckcStoresStockCheckoutAjax' => $this->context->link->getModuleLink('ckc_stores_stock', 'getStockCheckout'),
             'ckcStoresStockIdLang' => (int) $this->context->language->id,
         ]);
-        $this->context->controller->addJS($this->_path . 'assets/js/stores_stock.js');
+        if (!$this->hidesStoreChoice()) {
+            $this->context->controller->addJS($this->_path . 'assets/js/stores_stock.js');
+        }
         $this->context->controller->addCSS($this->_path . 'assets/css/stores_stock.css');
     }
     
@@ -156,6 +158,10 @@ class Ckc_Stores_Stock extends Module
             $id_product_attribute = (int)$params['product']['id_product_attribute'];
         }
 
+        if ($this->hidesStoreChoice()) {
+            return $this->renderNativeShopStock($params);
+        }
+
         require_once _PS_MODULE_DIR_ . 'ckc_stores_stock/classes/StockManager.php';
         $stockManager = new StockManager();
         $stockData = $stockManager->getStockData($id_product, $id_product_attribute, null);
@@ -205,6 +211,29 @@ class Ckc_Stores_Stock extends Module
     private function hidesStoreChoice(): bool
     {
         return (int) $this->context->shop->id === 1;
+    }
+
+    private function renderNativeShopStock($params)
+    {
+        $quantity = isset($params['product']['quantity']) ? (int) $params['product']['quantity'] : 0;
+        $label = $this->context->getTranslator()->trans('%qty% produits en stock', [], 'Shop.Theme.Customckc');
+        $label = strtr($label, ['%qty%' => $quantity]);
+
+        $this->context->smarty->assign([
+            'total_quantity' => $quantity,
+            'platform_stock' => 0,
+            'ui' => [
+                'state' => 'normal',
+                'title' => '',
+                'stock' => $label,
+                'subtitle' => '',
+                'image' => 'delivery.png',
+                'showStoreButton' => false,
+            ],
+            'show_store_selector' => false,
+        ]);
+
+        return $this->fetch('module:ckc_stores_stock/views/templates/hook/displayStock.tpl');
     }
 
 }

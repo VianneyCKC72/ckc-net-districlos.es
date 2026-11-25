@@ -10,7 +10,15 @@ class CartController extends CartControllerCore
 
         ) {
             if (Tools::getIsset('add') || Tools::getIsset('update')) {
-                if ($this->blockVictimeSuccesCartChange()) {
+                if ((int) $this->context->shop->id !== 1 && $this->blockVictimeSuccesCartChange()) {
+                    return;
+                }
+                if ((int) $this->context->shop->id === 1
+                    && Tools::getIsset('update')
+                    && $this->id_product
+                    && (string) Tools::getValue('op', 'up') === 'up'
+                    && $this->refuseNativeStockIncrease()
+                ) {
                     return;
                 }
                 $this->processChangeProductInCart();
@@ -65,6 +73,48 @@ class CartController extends CartControllerCore
         }
     }
 
+    private function refuseNativeStockIncrease(): bool
+    {
+        if ($this->qty <= 0) {
+            return false;
+        }
+
+        $currentQuantity = 0;
+        if ($this->context->cart && $this->context->cart->id) {
+            $cartProducts = $this->context->cart->getProducts();
+            if (is_array($cartProducts)) {
+                foreach ($cartProducts as $cartProduct) {
+                    if ($this->productInCartMatchesCriteria($cartProduct)) {
+                        $currentQuantity = (int) $cartProduct['cart_quantity'];
+                        break;
+                    }
+                }
+            }
+        }
+
+        $finalQuantity = $currentQuantity + $this->qty;
+        if ($finalQuantity <= $currentQuantity) {
+            return false;
+        }
+
+        $product = new Product($this->id_product, true, $this->context->language->id);
+        if (!$product->id || !$this->shouldAvailabilityErrorBeRaised($product, $finalQuantity)) {
+            return false;
+        }
+
+        $availableProductQuantity = Product::getQuantity($this->id_product, $this->id_product_attribute);
+        $this->errors[] = $this->trans(
+            'You can only buy %quantity% "%product%". Please adjust the quantity in your cart to continue.',
+            [
+                '%product%' => $product->name,
+                '%quantity%' => $availableProductQuantity,
+            ],
+            'Shop.Notifications.Error'
+        );
+
+        return true;
+    }
+
     private function getStockManager(): StockManager
     {
         require_once _PS_MODULE_DIR_ . 'ckc_stores_stock/classes/StockManager.php';
@@ -117,7 +167,7 @@ class CartController extends CartControllerCore
      */
     private function getVictimeSuccesCartState(): array
     {
-        if (!$this->context->cart || !$this->context->cart->id) {
+        if ((int) $this->context->shop->id === 1 || !$this->context->cart || !$this->context->cart->id) {
             return ['messages' => [], 'has_victime' => false];
         }
 

@@ -52,7 +52,7 @@ class OrderController extends OrderControllerCore
 
     private function getVictimeSuccesCartError(): ?string
     {
-        if (!$this->context->cart || !$this->context->cart->id) {
+        if ((int) $this->context->shop->id === 1 || !$this->context->cart || !$this->context->cart->id) {
             return null;
         }
 

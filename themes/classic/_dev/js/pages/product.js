@@ -278,8 +278,20 @@ $(document).ready(function () {
             success: function (data) {
                 if (data) {
                     if (cart) {
+                        if (data.hasError) {
+                            var message = Array.isArray(data.errors) ? data.errors.join(' ') : (data.errors || '');
+                            var $container = $('#notifications .notifications-container');
+                            if (message && $container.length) {
+                                $container.empty().append(
+                                    $('<article>', {
+                                        'class': 'alert alert-danger',
+                                        role: 'alert',
+                                        'data-alert': 'danger'
+                                    }).append($('<ul>').append($('<li>').text(message)))
+                                );
+                            }
+                        }
                         refreshCart();
-
                     } else {
                         updateViewProduct(data, formData.quantity);
                     }
