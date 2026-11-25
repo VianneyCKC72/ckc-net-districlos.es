@@ -11,6 +11,8 @@
                 <span class="thin style_findevie_thin">{$ui.subtitle}</span>
             </div>
         </div>
-        <button type="button" id="selectShop" style="text-align: start; text-decoration: underline;{if !$ui.showStoreButton} display: none;{/if}" class="d-block small text-black bg-transparent font-weight-semibold text-underline ckc-stores-stock-block__cta">{l s='Voir les stocks par magasin' d='Shop.Theme.Customckc'}</button>
+        {if $show_store_selector}
+            <button type="button" id="selectShop" style="text-align: start; text-decoration: underline;{if !$ui.showStoreButton} display: none;{/if}" class="d-block small text-black bg-transparent font-weight-semibold text-underline ckc-stores-stock-block__cta">{l s='Voir les stocks par magasin' d='Shop.Theme.Customckc'}</button>
+        {/if}
     </div>
 {/if}

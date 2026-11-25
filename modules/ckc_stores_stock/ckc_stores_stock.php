@@ -171,6 +171,7 @@ class Ckc_Stores_Stock extends Module
             'victime_succes' => isset($stockData['victime_succes']) ? $stockData['victime_succes'] : false,
             'ui' => isset($stockData['ui']) ? $stockData['ui'] : null,
             'i18n' => isset($stockData['i18n']) ? $stockData['i18n'] : null,
+            'show_store_selector' => !$this->hidesStoreChoice(),
         ]);
 
         return $this->fetch('module:ckc_stores_stock/views/templates/hook/displayStock.tpl');
@@ -178,11 +179,19 @@ class Ckc_Stores_Stock extends Module
 
     public function hookDisplayFooterProduct($params)
     {
+        if ($this->hidesStoreChoice()) {
+            return '';
+        }
+
         return $this->display(__FILE__, 'views/templates/hook/modal.tpl');
     }
 
     public function hookDisplayStockCheckout($params)
     {
+        if ($this->hidesStoreChoice()) {
+            return '';
+        }
+
         require_once _PS_MODULE_DIR_ . 'ckc_stores_stock/classes/StockManager.php';
         $stockManager = new StockManager();
 
@@ -191,6 +200,11 @@ class Ckc_Stores_Stock extends Module
         $this->context->smarty->assign($stockData);
 
         return $this->fetch('module:ckc_stores_stock/views/templates/hook/displayStockCheckout.tpl');
+    }
+
+    private function hidesStoreChoice(): bool
+    {
+        return (int) $this->context->shop->id === 1;
     }
 
 }

@@ -53,6 +53,8 @@ ES-04 a une préproduction restaurable et une référence des parcours avant net
 
 Une commande de test décrémente le stock espagnol et se traite dans le back-office. Le journal d’exécution ne montre aucun appel aux flux exclus. Le profil SAV traite une commande et un client en espagnol, et n’accède ni aux modules ni aux réglages techniques.
 
+25 novembre 2026, boutique 1 : le sélecteur de magasin et le résumé magasin du tunnel ne sont plus rendus par ckc_stores_stock (module laissé actif, calcul de stock conservé). PNX172BV s’ajoute sans magasin ; PNX102BG reste « Producto agotado » ; le tunnel n’affiche pas le bloc magasin du module et un prix de livraison est calculé pour le 75001. La boutique 2 n’est pas touchée.
+
 ### Décisions ouvertes
 
 Usages linguistiques des devis, factures et notifications. Marketplaces : faire arbitrer si les flux espagnols partent du site français ou du site espagnol. Si c’est le site espagnol, revoir le retrait des modules marketplaces de ce lot et chiffrer le connecteur à part.
