@@ -2,7 +2,7 @@
 
 Audit du 26/11/2026 sur `C:\laravel\cloture-discount.es`, boutique locale `http://cloture-discount.es.test/`, boutique 1 `Districlos`.
 
-Objectif : remplacer progressivement les blocs Creative Elements de l'accueil et du footer par des templates Smarty maison versionnés. Aucun remplacement n'est inclus dans cette passe.
+Objectif : remplacer progressivement les blocs Creative Elements de l'accueil et du footer par des templates Smarty maison versionnés. Le premier remplacement local est le bloc Avis clients, décrit dans la section Pilote.
 
 ## Methode et etat
 
@@ -119,10 +119,10 @@ Blocs observes sur `http://cloture-discount.es.test/` en desktop ES, apres defil
 | 15 | Service client + espace Pro | CE `text-editor`, `button`, `html` | rendu par CE | Telephone, horaires, lien pro, tracking | `#section-service-client` | chemin propose `themes/classic/templates/_partials/home/customer-service-pro.tpl` |
 | 16 | SEO clotures/grillages | CE `text-editor` | rendu par CE | Texte SEO, liens internes | `#bloc-seo-footer` | chemin propose `themes/classic/templates/_partials/home/seo-fences.tpl` |
 | 17 | SEO brise-vue/portails | CE `text-editor` | rendu par CE | Texte SEO, liens internes | `.elementor-element-eb0aa4d` | chemin propose `themes/classic/templates/_partials/home/seo-privacy-gates.tpl` |
-| 18 | Avis clients | CE + module `ckcproductreviews` | bloc mixte | Widget avis, carrousel, liens avis | `.elementor-element-826041c`, module `ckcproductreviews` | chemin propose `themes/classic/templates/_partials/home/customer-reviews.tpl` |
+| 18 | Avis clients | module `ckcproductreviews` | bloc mixte | Widget avis, carrousel, liens avis | `#ckcproductreviews` | `themes/classic/templates/_partials/home/customer-reviews.tpl` |
 | 19 | Footer principal | CE Footer ID 2 | rendu par CE | Logo, texte, reseaux, listes, liens cookies | `footer .elementor-2170101` | chemin propose `themes/classic/templates/_partials/footer-main.tpl` |
 
-Raccordement propose : les chemins `themes/classic/templates/_partials/home/*.tpl` seront appeles depuis un override theme de `modules/creativeelements/views/templates/front/theme/index.tpl` pendant la transition, puis depuis `themes/classic/templates/index.tpl` quand `CE_PAGE_INDEX` ne portera plus le corps d'accueil. Le chemin `themes/classic/templates/_partials/footer-main.tpl` sera appele depuis `themes/classic/templates/_partials/footer.tpl` apres desactivation ou remplacement de `CE_FOOTER` pour la boutique 1.
+Raccordement : un override theme de `index.tpl` ne serait pas servi. Creative Elements place `modules/creativeelements/views/templates/front/theme/` en tete des dossiers Smarty, donc ce fichier module est le template d'accueil reel. Les prochains partials d'accueil y seront inclus pendant la transition, puis depuis `themes/classic/templates/index.tpl` quand `CE_PAGE_INDEX` ne portera plus le corps. Le footer suivra `themes/classic/templates/_partials/footer.tpl` apres remplacement de `CE_FOOTER`.
 
 Observation mobile 390 x 844 : l'ordre visuel reste identique, avec variantes CE mobiles pour les categories, le service de pose et des hauteurs tres differentes. A verifier a nouveau a chaque bascule.
 
@@ -161,14 +161,24 @@ Interpretation : remplacer un bloc peut baisser le poids HTML et le nombre de no
 4. Migrer les blocs mixtes produits/categories en preservant les donnees catalogue et avis.
 5. Traiter le footer comme composant partage boutique 1, seulement apres validation de sa portee sur les pages principales.
 
-Fiche premier candidat :
+## Pilote Avis clients
 
-- Bloc : `Avis clients`.
-- Source actuelle : CE Home ID 1, UID ES `1170101`, section `.elementor-element-826041c`, widget `ps-widget-module`, module `ckcproductreviews`, hook `displayHome`.
-- Chemin propose : `themes/classic/templates/_partials/home/customer-reviews.tpl`.
-- Appel propose en transition : override theme du template module `themes/classic/modules/creativeelements/views/templates/front/theme/index.tpl`, juste apres `{$CE_PAGE_INDEX|cefilter}`, pendant que la section avis est retiree du JSON CE. A terme, appel depuis `themes/classic/templates/index.tpl` quand `CE_PAGE_INDEX` n'est plus utilise pour le corps d'accueil.
-- Donnees a conserver : widget avis, carousel, libelles traduits, liens vers avis, scripts eventuels du module.
-- Retour arriere : restaurer le rendu CE d'origine pour les trois UIDs Home, desactiver le rendu Smarty du partial, vider/regenerer les caches concernes, puis verifier qu'un seul bloc avis apparait. Ne pas toucher au module `ckcproductreviews`.
+Recette locale du 26/11/2026 sur `http://cloture-discount.es.test/` : un seul `#ckcproductreviews`, aucun titre ajoute, carrousel bureau et mobile, lien Avis Verifies, footer `elementor-2170101` toujours present. ES, EN et CA. La boutique 2 n'a pas ete rendue : `pro.cloture-discount.es.test` n'a pas de vhost Herd.
+
+Fichiers :
+
+- Partial : `themes/classic/templates/_partials/home/customer-reviews.tpl`, limite a `page.page_name == index` et `shop.id == 1`.
+- Appel : `modules/creativeelements/views/templates/front/theme/index.tpl`, dans `#content`, juste apres `{$CE_PAGE_INDEX|cefilter}`.
+- Point d'appel module : `themes/classic/plugins/function.ckchomereviews.php`. Il reprend le widget CE, `Hook::coreCallHook($module, 'hookdisplayHome', [])`. `{hook h='displayHome'}` reste vide sur l'accueil : `modules/creativeelements/modules/misc/module.php` retire `displayhome` du cache `hook_idsbyname` quand `CE_PAGE_INDEX` est actif. `{widget}` est un autre pipeline (`renderWidget`) et ne doit pas etre utilise.
+- Aucun libelle nouveau. Les textes viennent de `Shop.Theme.Customckc`.
+
+Bascule CE, a refaire sur la preproduction. Le commit Git emporte le template, le plugin, l'include et cette procedure. Il n'emporte pas la base.
+
+Avant ecriture, sauvegarde hors Git dans `C:\laravel\ce-pilot-avis-backup-20261126` : `ps_ce_meta.sql` pour les UID `1170101`, `1170201`, `1170401`, `ps_ce_theme_lang.sql` du theme 1 boutique 1 langues 1/2/4, `ps_ce_revision.sql`, et les CSS `1170101.css` / `1170201.css`. Empreintes `_elementor_data` relues avant modification : ES et CA `de8c9cac04a0d2455162998df4f7d921`, EN `99b4a958b530c2bbc8ce3e46e9a22cc5`.
+
+Retrait : derniere section de premier niveau seulement, si elle contient un seul widget `ps-widget-module` vers `ckcproductreviews` / `displayHome`. ES et CA : `826041c`. EN : `34fe690`. Reencoder avec `JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES`. Puis supprimer, pour ces trois UID seulement, les metas `_ce_element_cache` et `_elementor_css`, et les fichiers `modules/creativeelements/views/css/ce/1170101.css` et `1170201.css`. La visite suivante les regenere. Ne pas vider tout le cache CSS CE.
+
+Retour arriere coordonne : restaurer les trois dumps SQL, retirer l'include du template module (ou revenir au commit precedent), supprimer a nouveau `_ce_element_cache`, `_elementor_css` et les CSS regenerees de ces UID, puis verifier un seul bloc avis, celui de CE. Ne pas toucher a `ckcproductreviews`.
 
 ## Deroule reutilisable
 
