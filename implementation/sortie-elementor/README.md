@@ -13,7 +13,7 @@ Objectif : remplacer progressivement les blocs Creative Elements de l'accueil et
 - Base locale : `districlos_es_local`, prefixe `ps_`.
 - Langues : `es` id 1 active, `en` id 2 active, `fr` id 3 inactive, `ca` id 4 active. Le catalan est une copie castillane sur les themes observes.
 
-Annexe detaillee : `implementation/sortie-elementor/inventaire-creative-elements.csv`.
+Annexe detaillee : [`inventaire-creative-elements.csv`](inventaire-creative-elements.csv).
 
 ## Schema et inventaire
 
@@ -37,6 +37,8 @@ Selection reelle :
 - `CE_PAGE_INDEX` global = `1`, donc accueil boutique 1 = theme CE `page-index` ID 1, UID `1170101` en ES, `1170201` en EN, `1170401` en CA.
 - `CE_FOOTER` global = `2`, donc footer boutique 1 = theme CE `footer` ID 2, UID `2170101` en ES, `2170201` en EN, `2170401` en CA.
 - Boutique 2 a des overrides (`CE_FOOTER` = 3, `CE_PAGE_INDEX` = 6), hors bascule boutique 1.
+
+Terminologie pour les prochaines passes : `Home` ID 1 et `footer-site` ID 2 sont des themes CE complets. Les 18 lignes cartographiees dans le corps de l'accueil sont des emplacements visuels observes a l'interieur du theme CE `Home` ID 1, pas 18 templates CE independants.
 
 Requetes de lecture utiles :
 
@@ -124,6 +126,8 @@ Raccordement propose : les chemins `themes/classic/templates/_partials/home/*.tp
 
 Observation mobile 390 x 844 : l'ordre visuel reste identique, avec variantes CE mobiles pour les categories, le service de pose et des hauteurs tres differentes. A verifier a nouveau a chaque bascule.
 
+Arbitrage contenu avant creation de templates : `Magasins en France`, la banniere partenaire FDJ et le paiement fractionne contiennent encore des mentions France/FR ou des contraintes commerciales/legales. Ces blocs ne doivent pas etre figes en Smarty avant validation du contenu ES/EN/CA a conserver.
+
 Variantes langues :
 
 - EN : meme theme Home ID 1, UID `1170201`, contenu distinct et partiellement traduit.
@@ -164,7 +168,7 @@ Fiche premier candidat :
 - Chemin propose : `themes/classic/templates/_partials/home/customer-reviews.tpl`.
 - Appel propose en transition : override theme du template module `themes/classic/modules/creativeelements/views/templates/front/theme/index.tpl`, juste apres `{$CE_PAGE_INDEX|cefilter}`, pendant que la section avis est retiree du JSON CE. A terme, appel depuis `themes/classic/templates/index.tpl` quand `CE_PAGE_INDEX` n'est plus utilise pour le corps d'accueil.
 - Donnees a conserver : widget avis, carousel, libelles traduits, liens vers avis, scripts eventuels du module.
-- Retour arriere : retirer l'include Smarty ou restaurer la section avis dans CE Home ID 1 ; ne pas toucher au module `ckcproductreviews`.
+- Retour arriere : restaurer le rendu CE d'origine pour les trois UIDs Home, desactiver le rendu Smarty du partial, vider/regenerer les caches concernes, puis verifier qu'un seul bloc avis apparait. Ne pas toucher au module `ckcproductreviews`.
 
 ## Deroule reutilisable
 
