@@ -55,6 +55,8 @@ Une commande de test décrémente le stock espagnol et se traite dans le back-of
 
 25 novembre 2026, boutique 1 : le sélecteur de magasin et le résumé magasin du tunnel ne sont plus rendus par ckc_stores_stock (module laissé actif, calcul de stock conservé). PNX172BV s’ajoute sans magasin ; PNX102BG reste « Producto agotado » ; le tunnel n’affiche pas le bloc magasin du module et un prix de livraison est calculé pour le 75001. La boutique 2 n’est pas touchée.
 
+26 novembre 2026, recette technique locale close sur `e86dc71cd`. Boutique 1 : choix du magasin retiré, disponibilité et panier sur le stock natif. Vente hors stock bloquée : avec 3 disponibles, le passage de 2 à 4 est refusé avant écriture ; le passage suivant à 3 réussit et efface l’alerte. Ces deux comportements sont livrés dans Git. Le transporteur 1842 est dissocié de la boutique 1 seulement dans la base locale ; l’association boutique 2 est conservée. À 46001 Valencia, la recette ne propose plus le magasin de Muret, et aucun transporteur ne dessert encore ce panneau. Ce réglage n’est pas versionné : à vérifier lors de la préparation de la préproduction. Restent ouverts : la source des quantités de Valence, la règle commerciale des fins de série et la grille de livraison.
+
 ### Décisions ouvertes
 
 Usages linguistiques des devis, factures et notifications. Marketplaces : faire arbitrer si les flux espagnols partent du site français ou du site espagnol. Si c’est le site espagnol, revoir le retrait des modules marketplaces de ce lot et chiffrer le connecteur à part.
