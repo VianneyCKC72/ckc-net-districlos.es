@@ -1,0 +1,99 @@
+﻿kind;object_id;uid;title;type;base_active;shop;shop_active;lang;placement;json_chars;html_cache_chars;widget_count;widget_types;modules;hook_modules;published_or_affected;observed_render
+theme;1;1170201;Home;page-index;1;1;1;en;CE_PAGE_INDEX global boutique 1;169183;29097;144;button, call-to-action, heading, html, icon, icon-box, image, product-box, product-carousel, ps-widget-module, text-editor;blockreassurance, ckcproductreviews, tm_imageslider;displayHome;oui;observe accueil
+theme;1;1170301;Home;page-index;1;1;1;fr;CE_PAGE_INDEX global boutique 1;;36867;0;;;;oui;non observe
+theme;1;1170401;Home;page-index;1;1;1;ca;CE_PAGE_INDEX global boutique 1;257537;36791;192;button, call-to-action, heading, html, icon, icon-box, image, product-box, product-carousel, ps-widget-module, text-editor;blockreassurance, ckcproductreviews, tm_imageslider;displayHome;oui;observe accueil
+theme;3;3170102;footer-site-pro;footer;1;2;1;es;CE_FOOTER override boutique 2;13981;4529;5;html, image, social-icons, text-editor;;;oui;non observe
+theme;3;3170202;footer-site-pro;footer;1;2;1;en;CE_FOOTER override boutique 2;13960;4529;5;html, image, social-icons, text-editor;;;oui;non observe
+theme;3;3170302;footer-site-pro;footer;1;2;1;fr;CE_FOOTER override boutique 2;;4529;0;;;;oui;non observe
+theme;3;3170402;footer-site-pro;footer;1;2;1;ca;CE_FOOTER override boutique 2;13981;4529;5;html, image, social-icons, text-editor;;;oui;non observe
+theme;5;5170102;homepage-pro;page-index;1;2;1;es;CE_PAGE_INDEX override boutique 2;10321;1514;13;heading, html, product-grid, ps-widget-module;tm_imageslider;;oui;non observe
+theme;5;5170202;homepage-pro;page-index;1;2;1;en;CE_PAGE_INDEX override boutique 2;10200;1514;13;heading, html, product-grid, ps-widget-module;tm_imageslider;;oui;non observe
+theme;5;5170302;homepage-pro;page-index;1;2;1;fr;CE_PAGE_INDEX override boutique 2;;1514;0;;;;oui;non observe
+theme;5;5170402;homepage-pro;page-index;1;2;1;ca;CE_PAGE_INDEX override boutique 2;10321;1514;13;heading, html, product-grid, ps-widget-module;tm_imageslider;;oui;non observe
+theme;6;6170102;homepage-pro-default;page-index;1;2;1;es;CE_PAGE_INDEX override boutique 2;;0;0;;;;oui;non observe
+theme;6;6170202;homepage-pro-default;page-index;1;2;1;en;CE_PAGE_INDEX override boutique 2;;0;0;;;;oui;non observe
+theme;6;6170302;homepage-pro-default;page-index;1;2;1;fr;CE_PAGE_INDEX override boutique 2;;0;0;;;;oui;non observe
+theme;6;6170402;homepage-pro-default;page-index;1;2;1;ca;CE_PAGE_INDEX override boutique 2;;0;0;;;;oui;non observe
+theme;1;1170101;Home;page-index;1;1;1;es;CE_PAGE_INDEX global boutique 1;257537;36791;192;button, call-to-action, heading, html, icon, icon-box, image, product-box, product-carousel, ps-widget-module, text-editor;blockreassurance, ckcproductreviews, tm_imageslider;displayHome;oui;observe accueil
+theme;2;2170101;footer-site;footer;1;1;1;es;CE_FOOTER global boutique 1;52676;4545;6;html, ps-widget-module, social-icons, text-editor, theme-site-logo;;;oui;observe footer
+theme;2;2170201;footer-site;footer;1;1;1;en;CE_FOOTER global boutique 1;52736;4551;6;html, ps-widget-module, social-icons, text-editor, theme-site-logo;;;oui;observe footer
+theme;2;2170301;footer-site;footer;1;1;1;fr;CE_FOOTER global boutique 1;;4533;0;;;;oui;non observe
+theme;2;2170401;footer-site;footer;1;1;1;ca;CE_FOOTER global boutique 1;52676;4545;6;html, ps-widget-module, social-icons, text-editor, theme-site-logo;;;oui;observe footer
+theme;2;2170102;footer-site;footer;1;2;1;es;inconnu ou non affecte;52664;4533;6;html, ps-widget-module, social-icons, text-editor, theme-site-logo;;;oui;non observe
+theme;2;2170202;footer-site;footer;1;2;1;en;inconnu ou non affecte;52729;4507;6;html, ps-widget-module, social-icons, text-editor, theme-site-logo;;;oui;non observe
+theme;2;2170302;footer-site;footer;1;2;1;fr;inconnu ou non affecte;;4533;0;;;;oui;non observe
+theme;2;2170402;footer-site;footer;1;2;1;ca;inconnu ou non affecte;52664;4533;6;html, ps-widget-module, social-icons, text-editor, theme-site-logo;;;oui;non observe
+theme;4;4170102;header-pro;header;0;2;0;es;inconnu ou non affecte;;0;0;;;;non;non observe
+theme;4;4170202;header-pro;header;0;2;0;en;inconnu ou non affecte;;0;0;;;;non;non observe
+theme;4;4170302;header-pro;header;0;2;0;fr;inconnu ou non affecte;;0;0;;;;non;non observe
+theme;4;4170402;header-pro;header;0;2;0;ca;inconnu ou non affecte;;0;0;;;;non;non observe
+template;1;1010000;Module - Reassurance;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;392;0;1;ps-widget-module;blockreassurance;;oui;non observe
+template;2;2010000;Par défaut;kit;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;520;0;1;ps-widget-module;tm_imageslider;;oui;non observe
+template;3;3010000;Bandeau vert - Payez en plusieurs fois;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1072;284;1;text-editor;;;oui;non observe
+template;4;4010000;Section Slider Homepage + Bloc configurateur;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1243;241;2;ps-widget-module, text-editor;tm_imageslider;;oui;non observe
+template;5;5010000;Bloc de texte deux colonnes - Districlos, votre expert clotures;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1858;661;2;heading, text-editor;;;oui;non observe
+template;6;6010000;Liste de catégories - Vignette;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;10735;1466;6;call-to-action;;;oui;non observe
+template;7;7010000;Liste de kits;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1292;106;2;product-carousel, text-editor;;;oui;non observe
+template;8;8010000;Bloc texte SEO - Home;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1565;691;2;text-editor;;;oui;non observe
+template;9;9010000;Notre séléction ;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1708;399;3;html, product-carousel, text-editor;;;oui;non observe
+template;10;10010000;Bloc home - Magasin en france ;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;2143;939;2;html, text-editor;;;oui;non observe
+template;11;11010000;Produits garantie moins chers du web;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;;0;0;;;;oui;non observe
+template;12;12010000;block-left-ckc;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;5818;550;9;html, ps-widget-module, text-editor;pm_advancedsearch4, tm_sidebestsellers;displayLeftColumn;oui;non observe
+template;13;13010000;Page Magasin;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;23859;8194;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;14;14010000;categoryLastBlocks;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;18156;2630;10;call-to-action, html, ps-widget-module, text-editor;blockreassurance;;oui;non observe
+template;15;15010000;blockReassurance;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;800;0;1;ps-widget-module;blockreassurance;;oui;non observe
+template;16;16010000;BlockProduitsPopulaires;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1892;28;2;product-carousel, text-editor;;;oui;non observe
+template;17;17010000;Cloture discount à chatenoy en bresse;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;24081;8198;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;18;18010000;page-magasin-bourgogne;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;24205;8197;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;19;19010000;page-magasin-var;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;24362;8346;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;20;20010000;page-magasin-bretagne;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;24793;8916;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;21;21010000;page-magasin-eure;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;25527;9515;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;22;22010000;page-magasin-la-garde;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;25704;9945;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;23;23010000;page-magasin-languedoc;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;24232;8299;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;24;24010000;page-magasin-est;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;24711;8881;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;25;25010000;page-magasin-nord;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;25691;9816;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;26;26010000;page-magasin-savoie;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;25126;9295;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;27;27010000;page-magasin-auvergne;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;25329;9497;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;28;28010000;page-magasin-maine-et-loire;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;25610;9840;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;29;29010000;page-magasin-drome;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;20307;5189;24;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;30;30010000;page-magasin-gironde;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;20280;5187;24;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;31;31010000;page-magasin-seine-et-marne;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;26438;9257;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;32;32010000;page-magasin-rhone;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;24924;9081;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;33;33010000;page-magasin-occitanie;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;24724;8798;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;34;34010000;page-magasin-centre;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;24335;8190;25;google_maps, heading, image, image-box, text-editor;;;oui;non observe
+template;35;35010000;blockLeftCategoryShopPro;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1252;31;3;heading, ps-widget-module;pm_advancedsearch4, tm_sidebestsellers;displayLeftColumn;oui;non observe
+template;36;36010000;homepage-pro-connecte;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;37835;4410;34;button, heading, html, icon-box, image-carousel, product-carousel, ps-widget-module, star-rating, text-editor;tm_imageslider;;oui;non observe
+template;37;37010000;homepage-pro-invite;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;70354;6335;58;button, heading, html, icon-box, image, image-box, image-carousel, product-carousel, star-rating, text-editor;;;oui;non observe
+template;38;38010000;block remise sur quantité produits;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;600;0;1;product-grid;;;oui;non observe
+template;39;39010000;nos-recommandations-categoriePro;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1040;28;2;product-carousel, text-editor;;;oui;non observe
+template;40;40010000;categorie-pro-accessoires-produits-achetes;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1006;41;2;product-carousel, text-editor;;;oui;non observe
+template;41;41010000;Incontournables de la saison;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;382;0;1;product-grid;;;oui;non observe
+template;42;42010000;Remises sur quantité;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;430;0;1;product-grid;;;oui;non observe
+template;43;43010000;Compte à rebours ;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;764;0;1;html;;;oui;non observe
+template;44;44010000;remises sur qtés;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;701;0;1;product-grid;;;oui;non observe
+template;45;45010000;avis-1;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1002;34;1;heading;;;oui;non observe
+template;46;46010000;avis-2;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;12198;1110;9;heading, star-rating, text-editor;;;oui;non observe
+template;47;47010000;caté soldes;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;11323;1323;6;image-box;;;oui;non observe
+template;48;48010000;ab test ordi;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;37229;4548;20;icon-box, image;;;oui;non observe
+template;49;49010000;ab teest mobile;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;46462;4573;20;icon-box, image;;;oui;non observe
+template;50;50010000;Le club pro;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;954;20;1;heading;;;oui;non observe
+template;51;51010000;le club pro bloc;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;6831;1102;8;button, icon-box, text-editor;;;oui;non observe
+template;52;52010000;tableau comparatif;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;9714;585;20;divider, text-editor;;;oui;non observe
+template;53;53010000;titre h2;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1026;102;2;heading, text-editor;;;oui;non observe
+template;54;54010000;style de texte comparatif;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1010;104;2;heading;;;oui;non observe
+template;55;55010000;modèle de texte -2;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;3001;1095;5;heading, text-editor;;;oui;non observe
+template;56;56010000;Voir aussi;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;508;19;1;heading;;;oui;non observe
+template;57;57010000;Voir aussi-2;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;826;120;1;text-editor;;;oui;non observe
+template;58;58010000;texte;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;1288;671;1;text-editor;;;oui;non observe
+template;59;59010000;tableau comparatif 3 colonnes;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;14235;807;32;divider, text-editor;;;oui;non observe
+template;60;60010000;Le club Pro;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;955;20;1;heading;;;oui;non observe
+template;61;61010000;club pro;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;6366;818;6;icon-box, text-editor;;;oui;non observe
+template;62;62010000;homepage-pro-connecte-en;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;37908;4211;34;button, heading, html, icon-box, image-carousel, product-carousel, ps-widget-module, star-rating, text-editor;tm_imageslider;;oui;non observe
+template;63;63010000;homepage-pro-invite-en;page;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;69658;5916;58;button, heading, html, icon-box, image, image-box, image-carousel, product-carousel, star-rating, text-editor;;;oui;non observe
+template;64;64010000;service de pose;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;8913;857;7;button, icon, text-editor;;;oui;non observe
+template;65;65010000;service de pose mobile;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;9673;848;7;button, icon, text-editor;;;oui;non observe
+template;66;66010000;service de pose -mobile;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;9670;848;7;button, icon, text-editor;;;oui;non observe
+template;67;67010000;catégories version mobile;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;33845;5278;27;icon-box, image, text-editor;;;oui;non observe
+template;68;68010000;catégories en mobile;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;33818;5278;27;icon-box, image, text-editor;;;oui;non observe
+template;69;69010000;catégories destockage;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;29588;5269;27;icon-box, image, text-editor;;;oui;non observe
+template;70;70010000;destockages EN;section;1;0;;;bibliotheque CE, emplacement inconnu tant que non appele;33837;5278;27;icon-box, image, text-editor;;;oui;non observe
