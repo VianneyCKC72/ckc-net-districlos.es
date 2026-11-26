@@ -278,18 +278,24 @@ $(document).ready(function () {
             success: function (data) {
                 if (data) {
                     if (cart) {
-                        if (data.hasError) {
-                            var message = Array.isArray(data.errors) ? data.errors.join(' ') : (data.errors || '');
-                            var $container = $('#notifications .notifications-container');
-                            if (message && $container.length) {
-                                $container.empty().append(
-                                    $('<article>', {
-                                        'class': 'alert alert-danger',
-                                        role: 'alert',
-                                        'data-alert': 'danger'
-                                    }).append($('<ul>').append($('<li>').text(message)))
-                                );
+                        var message = (Array.isArray(data.errors)
+                            ? data.errors.filter(Boolean).join(' ')
+                            : (typeof data.errors === 'string' ? data.errors : '')).trim();
+                        var $container = $('#notifications .notifications-container');
+                        var $alert = $container.find('[data-cart-stock-alert="1"]');
+                        if (message && $container.length) {
+                            if (!$alert.length) {
+                                $alert = $('<article>', {
+                                    'class': 'alert alert-danger',
+                                    role: 'alert',
+                                    'data-alert': 'danger',
+                                    'data-cart-stock-alert': '1'
+                                }).append($('<ul>').append($('<li>')));
+                                $container.append($alert);
                             }
+                            $alert.find('li').text(message);
+                        } else {
+                            $alert.remove();
                         }
                         refreshCart();
                     } else {
