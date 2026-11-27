@@ -168,17 +168,21 @@ Recette locale du 26/11/2026 sur `http://cloture-discount.es.test/` : un seul `#
 Fichiers :
 
 - Partial : `themes/classic/templates/_partials/home/customer-reviews.tpl`, limite a `page.page_name == index` et `shop.id == 1`.
-- Appel : `modules/creativeelements/views/templates/front/theme/index.tpl`, dans `#content`, juste apres `{$CE_PAGE_INDEX|cefilter}`.
+- Appel teste : `modules/creativeelements/views/templates/front/theme/index.tpl`, dans `#content`, juste apres `{$CE_PAGE_INDEX|cefilter}`. Creative Elements place ce dossier en tete des templates, et il n'existe pas de surcharge `themes/classic/modules/creativeelements/.../index.tpl`. L'include reste donc dans le fichier du module. Une mise a jour de Creative Elements qui remplace cet `index.tpl` retire le raccordement : apres chaque mise a jour, remettre `{include file='_partials/home/customer-reviews.tpl'}` au meme endroit. Le partial et le plugin, eux, sont dans le theme.
 - Point d'appel module : `themes/classic/plugins/function.ckchomereviews.php`. Il reprend le widget CE, `Hook::coreCallHook($module, 'hookdisplayHome', [])`. `{hook h='displayHome'}` reste vide sur l'accueil : `modules/creativeelements/modules/misc/module.php` retire `displayhome` du cache `hook_idsbyname` quand `CE_PAGE_INDEX` est actif. `{widget}` est un autre pipeline (`renderWidget`) et ne doit pas etre utilise.
 - Aucun libelle nouveau. Les textes viennent de `Shop.Theme.Customckc`.
 
-Bascule CE, a refaire sur la preproduction. Le commit Git emporte le template, le plugin, l'include et cette procedure. Il n'emporte pas la base.
+Le commit Git emporte le template, le plugin, l'include et cette procedure. Il n'emporte pas la base. En local, le code de la branche et la base boutique 1 sont deja alignes : les sections avis CE sont retirees.
 
-Avant ecriture, sauvegarde hors Git dans `C:\laravel\ce-pilot-avis-backup-20261126` : `ps_ce_meta.sql` pour les UID `1170101`, `1170201`, `1170401`, `ps_ce_theme_lang.sql` du theme 1 boutique 1 langues 1/2/4, `ps_ce_revision.sql`, et les CSS `1170101.css` / `1170201.css`. Empreintes `_elementor_data` relues avant modification : ES et CA `de8c9cac04a0d2455162998df4f7d921`, EN `99b4a958b530c2bbc8ce3e46e9a22cc5`.
+Bascule preproduction, dans une seule fenetre de maintenance. Le retrait des sections CE et le deploiement du code se font ensemble, avant la reprise du trafic. Les UID, les identifiants de section et la sauvegarde `C:\laravel\ce-pilot-avis-backup-20261126` decrivent seulement la base de developpement. Les relire sur la base cible avant de les reutiliser, et prendre la sauvegarde sur cette base.
 
-Retrait : derniere section de premier niveau seulement, si elle contient un seul widget `ps-widget-module` vers `ckcproductreviews` / `displayHome`. ES et CA : `826041c`. EN : `34fe690`. Reencoder avec `JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES`. Puis supprimer, pour ces trois UID seulement, les metas `_ce_element_cache` et `_elementor_css`, et les fichiers `modules/creativeelements/views/css/ce/1170101.css` et `1170201.css`. La visite suivante les regenere. Ne pas vider tout le cache CSS CE.
+1. Reperer les UID Home de la boutique 1 a partir de `CE_PAGE_INDEX`, une ligne par langue active.
+2. Sauvegarder hors Git, pour ces UID, `ps_ce_meta`, `ps_ce_theme_lang` et `ps_ce_revision`, plus les CSS `modules/creativeelements/views/css/ce/<uid>.css`.
+3. Pour chaque langue, retirer uniquement la section de premier niveau dont le seul widget est `ps-widget-module` avec `module=ckcproductreviews` et `hook=displayHome`. Sur la base locale, cette section etait la derniere : ES et CA `826041c` (UID `1170101`, `1170401`), EN `34fe690` (UID `1170201`). Empreintes `_elementor_data` avant le retrait local : ES et CA `de8c9cac04a0d2455162998df4f7d921`, EN `99b4a958b530c2bbc8ce3e46e9a22cc5`.
+4. Reencoder avec `JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES`.
+5. Dans la meme fenetre, deployer le code du pilote et supprimer, pour ces UID seulement, les metas `_ce_element_cache` et `_elementor_css`, puis leurs fichiers CSS. La premiere requete les regenere. Ne pas vider tout le cache CSS CE.
 
-Retour arriere coordonne : restaurer les trois dumps SQL, retirer l'include du template module (ou revenir au commit precedent), supprimer a nouveau `_ce_element_cache`, `_elementor_css` et les CSS regenerees de ces UID, puis verifier un seul bloc avis, celui de CE. Ne pas toucher a `ckcproductreviews`.
+Retour arriere coordonne, dans une meme fenetre : restaurer uniquement les donnees CE de ces UID depuis la sauvegarde de la cible, retirer l'include de l'`index.tpl` du module pour retablir le rendu CE precedent, puis supprimer `_ce_element_cache`, `_elementor_css` et les CSS regenerees de ces UID afin de les regenerer. Verifier ensuite un seul bloc avis, celui de CE. Ne pas toucher a `ckcproductreviews`, ni au reste de la base.
 
 ## Deroule reutilisable
 
