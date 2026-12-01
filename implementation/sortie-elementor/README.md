@@ -118,7 +118,7 @@ Blocs observes sur `http://cloture-discount.es.test/` en desktop ES, apres defil
 | 14 | Service de pose | CE `icon`, `text-editor`, `button` | rendu par CE | CTA, conditions, blocs mobile | `.elementor-element-96ae77e`, mobile `.elementor-element-df09043` | chemin propose `themes/classic/templates/_partials/home/installation-service.tpl` |
 | 15 | Service client + espace Pro | CE `text-editor`, `button`, `html` | rendu par CE | Telephone, horaires, lien pro, tracking | `#section-service-client` | chemin propose `themes/classic/templates/_partials/home/customer-service-pro.tpl` |
 | 16 | SEO clotures/grillages | partial Smarty, boutique 1 | rendu par le theme | Texte SEO, liens categories 3 et 2 | `#bloc-seo-footer` | `themes/classic/templates/_partials/home/seo-fences.tpl` |
-| 17 | SEO brise-vue/portails | CE `text-editor` | rendu par CE | Texte SEO, liens internes | `.elementor-element-eb0aa4d` | chemin propose `themes/classic/templates/_partials/home/seo-privacy-gates.tpl` |
+| 17 | SEO brise-vue/portails | partial Smarty, boutique 1 | rendu par le theme | Texte SEO, liens categories 6, 42, 125, 130 et 4 | `#bloc-seo-privacy` | `themes/classic/templates/_partials/home/seo-privacy-gates.tpl` |
 | 18 | Avis clients | module `ckcproductreviews` | bloc mixte | Widget avis, carrousel, liens avis | `#ckcproductreviews` | `themes/classic/templates/_partials/home/customer-reviews.tpl` |
 | 19 | Footer principal | CE Footer ID 2 | rendu par CE | Logo, texte, reseaux, listes, liens cookies | `footer .elementor-2170101` | chemin propose `themes/classic/templates/_partials/footer-main.tpl` |
 
@@ -144,7 +144,7 @@ Etat au 1/12/2026, depot `dev`. Le vhost `http://cloture-discount.es.test/` sert
 | 12-14 | `A09` magasins et pose | Ouvert. Mentions France et service de pose a arbitrer. |
 | 15 | `A10` service client | Ouvert. Telephone, horaires et avantages Pro restent a saisir. |
 | 16 | `A12` clotures | Fait pour la boutique 1. Voir Bloc SEO clotures. |
-| 17 | `A12` brise-vue | Pas commence. |
+| 17 | `A12` brise-vue | Fait pour la boutique 1. Voir Bloc SEO brise-vue. |
 | 18 | `A11` avis | Fait. |
 | 19 | `F01`-`F04` footer | Ouvert. Decisions bloquantes dans `implementation/integration-maquette/footer/README.md`. |
 
@@ -213,7 +213,7 @@ Le texte ES et CA est encore le francais qui etait dans CE. EN reprend le texte 
 Fichiers :
 
 - Partial : `themes/classic/templates/_partials/home/seo-fences.tpl`, limite a l'accueil boutique 1.
-- Place : `{homece}` insere le partial juste avant la derniere section CE de premier niveau. Cette derniere section est encore le bloc brise-vue. Quand elle sortira de CE, il faudra changer ce point d'insertion.
+- Place : `{homece}` rend le corps CE. Les partials `seo-fences.tpl` et `seo-privacy-gates.tpl` suivent, avant les avis.
 - Styles : `themes/classic/_dev/css/pages/home/_seo-fences.scss` et `themes/classic/assets/css/home-seo-fences.css`. Le CSS est lie depuis le partial. `theme.scss` n'est pas modifie : il est tenu par le travail hero.
 - Catalogues neufs : `themes/classic/translations/{es-ES,en-US,ca-ES}/ShopThemeHomeseo.*.xlf`, domaine `Shop.Theme.Homeseo`. Apres ajout, supprimer `var/cache/prod/translations/catalogue.*.php` pour que le front relise les fichiers.
 
@@ -228,6 +228,16 @@ Bascule preproduction, dans la meme fenetre que le code. Relire les UID et la se
 5. Deployer le code et supprimer `_ce_element_cache` et `_elementor_css` de ces UID seulement.
 
 Retour arriere : restaurer ces UID depuis la sauvegarde de la cible, remettre `{$CE_PAGE_INDEX|cefilter}` a la place de `{homece}`, puis regenerer les caches de ces UID. Verifier un seul `#bloc-seo-footer`, celui de CE.
+
+## Bloc SEO brise-vue
+
+Recette locale du 1/12/2026 : un seul `#bloc-seo-privacy` juste apres `#bloc-seo-footer`, avant un seul `#ckcproductreviews`. Cinq liens, categories 6, 42, 125, 130 et 4. Bureau 1440 px : deux colonnes. Mobile 390 px : colonnes empilees. ES, EN et CA. Le texte ES et CA reste le francais de CE. EN reprend l'anglais de CE. Les URL `cloture-discount.fr` ne sont plus recopiees.
+
+Partial : `themes/classic/templates/_partials/home/seo-privacy-gates.tpl`. Meme feuille `home-seo-fences.css` et meme domaine `Shop.Theme.Homeseo`.
+
+Sauvegarde : `C:\laravel\ce-pilot-seo-privacy-backup-20261201`. Empreintes avant : ES et CA `61df3c9a9440d5aeaf65016c80aeb469`, EN `f541ddaf2f3bae1e5d6a256f55f0f071`. Apres : ES et CA `105a0244508cf3980f23dad438a8f288`, EN `ae28b2741f30891a1728bc87b62fd8c0`. Sections retirees : ES et CA `eb0aa4d`, EN `ab72877`, dernieres sections de premier niveau. La copie boutique 2 `1170102` est inchangee (`4b6ca3d1f3782eb228d7ee2da8e77a64`).
+
+Retour arriere : restaurer ces UID depuis la sauvegarde de la cible, retirer l'include `seo-privacy-gates.tpl`, regenerer les caches de ces UID. Le bloc clotures reste en Smarty.
 
 ## Deroule reutilisable
 
