@@ -31,7 +31,8 @@ class CartRule extends CartRuleCore
     {
         if(!parent::haveCartRuleToday($idCustomer))
         {
-            return Module::getInstanceByName('ets_promotion')->haveCartRuleToday();
+            $module = Module::getInstanceByName('ets_promotion');
+            return $module ? $module->haveCartRuleToday() : false;
         }
         else
             return true;
@@ -52,7 +53,10 @@ class CartRule extends CartRuleCore
         $highlight_only = false
     ) {
         $result = parent::getCustomerCartRules($id_lang,$id_customer,$active,$includeGeneric,$inStock,$cart,$free_shipping_only,$highlight_only);
-        Module::getInstanceByName('ets_promotion')->getCustomerCartRules($result,$id_customer,$highlight_only);
+        $module = Module::getInstanceByName('ets_promotion');
+        if ($module) {
+            $module->getCustomerCartRules($result, $id_customer, $highlight_only);
+        }
         return $result;
     }
     /*
