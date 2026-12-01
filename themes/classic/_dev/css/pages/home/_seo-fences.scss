@@ -1,0 +1,19 @@
+.home-seo-fences {
+  h2 {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 140%;
+  }
+
+  p {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 140%;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-seo-fences__next {
+    margin-top: 15px;
+  }
+}

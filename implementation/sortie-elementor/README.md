@@ -117,7 +117,7 @@ Blocs observes sur `http://cloture-discount.es.test/` en desktop ES, apres defil
 | 13 | Titre service de pose | CE `text-editor` | rendu par CE | Texte promo | `.elementor-element-1770ca9` | chemin propose `themes/classic/templates/_partials/home/installation-promo-title.tpl` |
 | 14 | Service de pose | CE `icon`, `text-editor`, `button` | rendu par CE | CTA, conditions, blocs mobile | `.elementor-element-96ae77e`, mobile `.elementor-element-df09043` | chemin propose `themes/classic/templates/_partials/home/installation-service.tpl` |
 | 15 | Service client + espace Pro | CE `text-editor`, `button`, `html` | rendu par CE | Telephone, horaires, lien pro, tracking | `#section-service-client` | chemin propose `themes/classic/templates/_partials/home/customer-service-pro.tpl` |
-| 16 | SEO clotures/grillages | CE `text-editor` | rendu par CE | Texte SEO, liens internes | `#bloc-seo-footer` | chemin propose `themes/classic/templates/_partials/home/seo-fences.tpl` |
+| 16 | SEO clotures/grillages | partial Smarty, boutique 1 | rendu par le theme | Texte SEO, liens categories 3 et 2 | `#bloc-seo-footer` | `themes/classic/templates/_partials/home/seo-fences.tpl` |
 | 17 | SEO brise-vue/portails | CE `text-editor` | rendu par CE | Texte SEO, liens internes | `.elementor-element-eb0aa4d` | chemin propose `themes/classic/templates/_partials/home/seo-privacy-gates.tpl` |
 | 18 | Avis clients | module `ckcproductreviews` | bloc mixte | Widget avis, carrousel, liens avis | `#ckcproductreviews` | `themes/classic/templates/_partials/home/customer-reviews.tpl` |
 | 19 | Footer principal | CE Footer ID 2 | rendu par CE | Logo, texte, reseaux, listes, liens cookies | `footer .elementor-2170101` | chemin propose `themes/classic/templates/_partials/footer-main.tpl` |
@@ -127,6 +127,26 @@ Raccordement : un override theme de `index.tpl` ne serait pas servi. Creative El
 Observation mobile 390 x 844 : l'ordre visuel reste identique, avec variantes CE mobiles pour les categories, le service de pose et des hauteurs tres differentes. A verifier a nouveau a chaque bascule.
 
 Arbitrage contenu avant creation de templates : `Magasins en France`, la banniere partenaire FDJ et le paiement fractionne contiennent encore des mentions France/FR ou des contraintes commerciales/legales. Ces blocs ne doivent pas etre figes en Smarty avant validation du contenu ES/EN/CA a conserver.
+
+Etat au 1/12/2026, depot `dev`. Le vhost `http://cloture-discount.es.test/` sert ce depot. Les themes CE 1 et 2 ne sont pas partages avec le rendu boutique 2 : `CE_PAGE_INDEX` boutique 2 = 6, `CE_FOOTER` boutique 2 = 3. Des metas `1170102`, `1170202` et `1170402` existent, mais elles ne sont pas le rendu boutique 2. Le footer theme 2 est aussi actif dans `ps_ce_theme_shop` pour la boutique 2, sans etre selectionne.
+
+| Pos. | Zone | Etat |
+|---:|---|---|
+| 1 | `A01` promo | Section `1442cf8` absente du JSON servi. Pas de partial. |
+| 2 | `A01` hero | Partial non versionne, include local dans l'`index.tpl` du module. Section `1458001a` absente. Travail parallele, non repris dans ce lot. |
+| 3 | `A02` reassurance | Pas commence. Module `blockreassurance`. |
+| 4 | `A03` paiement fractionne | Ouvert. Oney hors V1. Decision : publier ou non un texte ES/EN/CA sans service. |
+| 5 | `A05` intro SEO | Pas commence. Le texte cite encore le reseau de magasins en France. |
+| 6 | `A04` categories | Pas commence. |
+| 7-8 | `A06` selection | Pas commence. Produits a garder dynamiques. |
+| 9 | banniere FDJ | Ouvert. Pas d'offre espagnole validee. Ne pas remettre l'offre francaise. |
+| 10-11 | `A08` kits | Pas commence. Carrousel a garder dynamique. |
+| 12-14 | `A09` magasins et pose | Ouvert. Mentions France et service de pose a arbitrer. |
+| 15 | `A10` service client | Ouvert. Telephone, horaires et avantages Pro restent a saisir. |
+| 16 | `A12` clotures | Fait pour la boutique 1. Voir Bloc SEO clotures. |
+| 17 | `A12` brise-vue | Pas commence. |
+| 18 | `A11` avis | Fait. |
+| 19 | `F01`-`F04` footer | Ouvert. Decisions bloquantes dans `implementation/integration-maquette/footer/README.md`. |
 
 Variantes langues :
 
@@ -168,7 +188,7 @@ Recette locale du 26/11/2026 sur `http://cloture-discount.es.test/` : un seul `#
 Fichiers :
 
 - Partial : `themes/classic/templates/_partials/home/customer-reviews.tpl`, limite a `page.page_name == index` et `shop.id == 1`.
-- Appel teste : `modules/creativeelements/views/templates/front/theme/index.tpl`, dans `#content`, juste apres `{$CE_PAGE_INDEX|cefilter}`. Creative Elements place ce dossier en tete des templates, et il n'existe pas de surcharge `themes/classic/modules/creativeelements/.../index.tpl`. L'include reste donc dans le fichier du module. Une mise a jour de Creative Elements qui remplace cet `index.tpl` retire le raccordement : apres chaque mise a jour, remettre `{include file='_partials/home/customer-reviews.tpl'}` au meme endroit. Le partial et le plugin, eux, sont dans le theme.
+- Appel teste : `modules/creativeelements/views/templates/front/theme/index.tpl`, dans `#content`. Le corps CE passe par `{homece}` (`themes/classic/plugins/function.homece.php`), qui remplace `{$CE_PAGE_INDEX|cefilter}`. L'include avis reste juste apres. Creative Elements place ce dossier en tete des templates, et il n'existe pas de surcharge `themes/classic/modules/creativeelements/.../index.tpl`. Une mise a jour de Creative Elements qui remplace cet `index.tpl` retire le raccordement : apres chaque mise a jour, remettre `{homece}` et `{include file='_partials/home/customer-reviews.tpl'}`. Les partials et les plugins restent dans le theme.
 - Point d'appel module : `themes/classic/plugins/function.ckchomereviews.php`. Il reprend le widget CE, `Hook::coreCallHook($module, 'hookdisplayHome', [])`. `{hook h='displayHome'}` reste vide sur l'accueil : `modules/creativeelements/modules/misc/module.php` retire `displayhome` du cache `hook_idsbyname` quand `CE_PAGE_INDEX` est actif. `{widget}` est un autre pipeline (`renderWidget`) et ne doit pas etre utilise.
 - Aucun libelle nouveau. Les textes viennent de `Shop.Theme.Customckc`.
 
@@ -183,6 +203,31 @@ Bascule preproduction, dans une seule fenetre de maintenance. Le retrait des sec
 5. Dans la meme fenetre, deployer le code du pilote et supprimer, pour ces UID seulement, les metas `_ce_element_cache` et `_elementor_css`, puis leurs fichiers CSS. La premiere requete les regenere. Ne pas vider tout le cache CSS CE.
 
 Retour arriere coordonne, dans une meme fenetre : restaurer uniquement les donnees CE de ces UID depuis la sauvegarde de la cible, retirer l'include de l'`index.tpl` du module pour retablir le rendu CE precedent, puis supprimer `_ce_element_cache`, `_elementor_css` et les CSS regenerees de ces UID afin de les regenerer. Verifier ensuite un seul bloc avis, celui de CE. Ne pas toucher a `ckcproductreviews`, ni au reste de la base.
+
+## Bloc SEO clotures
+
+Recette locale du 1/12/2026 sur `http://cloture-discount.es.test/` : un seul `#bloc-seo-footer`, avant la section CE brise-vue (`eb0aa4d` en ES/CA, `ab72877` en EN), puis un seul `#ckcproductreviews`, puis le footer. Bureau 1440 px : deux colonnes. Mobile 390 px : colonnes empilees. ES, EN et CA.
+
+Le texte ES et CA est encore le francais qui etait dans CE. EN reprend le texte anglais de CE. Les liens ne recopient plus les URL `cloture-discount.fr` : ce sont les categories 3 et 2, generees pour la langue courante.
+
+Fichiers :
+
+- Partial : `themes/classic/templates/_partials/home/seo-fences.tpl`, limite a l'accueil boutique 1.
+- Place : `{homece}` insere le partial juste avant la derniere section CE de premier niveau. Cette derniere section est encore le bloc brise-vue. Quand elle sortira de CE, il faudra changer ce point d'insertion.
+- Styles : `themes/classic/_dev/css/pages/home/_seo-fences.scss` et `themes/classic/assets/css/home-seo-fences.css`. Le CSS est lie depuis le partial. `theme.scss` n'est pas modifie : il est tenu par le travail hero.
+- Catalogues neufs : `themes/classic/translations/{es-ES,en-US,ca-ES}/ShopThemeHomeseo.*.xlf`, domaine `Shop.Theme.Homeseo`. Apres ajout, supprimer `var/cache/prod/translations/catalogue.*.php` pour que le front relise les fichiers.
+
+Le commit emporte ces fichiers et `{homece}` a la place de `{$CE_PAGE_INDEX|cefilter}`. Il n'emporte pas la base. En local, le code et la base boutique 1 sont alignes. La copie boutique 2 `1170102` n'a pas ete modifiee. Sauvegarde locale : `C:\laravel\ce-pilot-seo-fences-backup-20261201`. Empreintes `_elementor_data` avant retrait : ES et CA `51d93aa99ed4b84ae5e2c90b557ad46d`, EN `d050e5aaf8a1c324c47bbea16782458d`. Apres : ES et CA `61df3c9a9440d5aeaf65016c80aeb469`, EN `f541ddaf2f3bae1e5d6a256f55f0f071`.
+
+Bascule preproduction, dans la meme fenetre que le code. Relire les UID et la section sur la base cible. Ne pas reutiliser cette sauvegarde.
+
+1. Reperer les UID Home boutique 1 depuis `CE_PAGE_INDEX`.
+2. Sauvegarder hors Git `ps_ce_meta` et `ps_ce_theme_lang` de ces UID.
+3. Retirer uniquement la section de premier niveau dont l'ancre est `bloc-seo-footer`, ou, si l'ancre manque, la section de deux widgets `text-editor` placee juste avant le second texte SEO. En local : ES et CA `1404cd54` (UID `1170101`, `1170401`), EN `b2a6ca2` (UID `1170201`).
+4. Reencoder avec `JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES`.
+5. Deployer le code et supprimer `_ce_element_cache` et `_elementor_css` de ces UID seulement.
+
+Retour arriere : restaurer ces UID depuis la sauvegarde de la cible, remettre `{$CE_PAGE_INDEX|cefilter}` a la place de `{homece}`, puis regenerer les caches de ces UID. Verifier un seul `#bloc-seo-footer`, celui de CE.
 
 ## Deroule reutilisable
 

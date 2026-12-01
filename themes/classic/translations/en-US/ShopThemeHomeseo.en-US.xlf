@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="fr-FR" target-language="en-US" datatype="plaintext" original="ShopThemeHomeseo">
+    <body>
+      <trans-unit id="1">
+        <source>Cloture Discount : votre expert en clôtures et grillages</source>
+        <target>Cloture Discount: Your Fencing &amp; Wire Mesh Experts</target>
+      </trans-unit>
+      <trans-unit id="2">
+        <source>Depuis plus de 15 ans, Cloture Discount est la boutique de référence pour tous vos besoins en clôtures et grillages. Nous proposons un large choix de clôtures pour délimiter et protéger vos espaces extérieurs. Notre savoir-faire en matière de clôtures et grillages vous permet de protéger vos proches, délimiter votre terrain et sécuriser vos animaux. Découvrez les produits Districlos adaptés aux besoins des particuliers comme des professionnels.</source>
+        <target>For over 15 years, Cloture Discount has been a trusted specialist for all your fencing and wire mesh needs. We offer a wide range of fencing solutions to define and protect your outdoor spaces. Our expertise in fencing and wire mesh helps you protect your loved ones, define your property boundaries and keep your animals safe. Discover Districlos products, designed to meet the needs of both individuals and professionals.</target>
+      </trans-unit>
+      <trans-unit id="3">
+        <source>Notre gamme de clôtures et grillages</source>
+        <target>Our Range of Fencing and Wire Mesh</target>
+      </trans-unit>
+      <trans-unit id="4">
+        <source>Notre sélection de clôtures et grillages est composée de produits résistants et esthétiques pour sécuriser et embellir votre propriété. Grand choix de produits : du [1]grillage rigide[/1] au [2]grillage souple[/2], des panneaux rigides en acier galvanisé en passant par les grillages en rouleau simple ou triple torsion, nos différents types de grillages sont disponibles au meilleur prix et se déclinent en plusieurs couleurs, matériaux et dimensions.</source>
+        <target>Our selection of fencing and wire mesh products combines durability and aesthetics to secure and enhance your property. Choose from a wide range of products, from [1]rigid wire mesh fencing[/1] to [2]flexible wire mesh fencing[/2], including rigid galvanized steel panels and wire mesh rolls with single or triple-twist designs. Our different types of wire mesh are available at competitive prices and come in a variety of colours, materials and dimensions.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

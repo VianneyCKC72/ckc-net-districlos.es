@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="fr-FR" target-language="ca-ES" datatype="plaintext" original="ShopThemeHomeseo">
+    <body>
+      <trans-unit id="1">
+        <source>Cloture Discount : votre expert en clôtures et grillages</source>
+        <target>Cloture Discount : votre expert en clôtures et grillages</target>
+      </trans-unit>
+      <trans-unit id="2">
+        <source>Depuis plus de 15 ans, Cloture Discount est la boutique de référence pour tous vos besoins en clôtures et grillages. Nous proposons un large choix de clôtures pour délimiter et protéger vos espaces extérieurs. Notre savoir-faire en matière de clôtures et grillages vous permet de protéger vos proches, délimiter votre terrain et sécuriser vos animaux. Découvrez les produits Districlos adaptés aux besoins des particuliers comme des professionnels.</source>
+        <target>Depuis plus de 15 ans, Cloture Discount est la boutique de référence pour tous vos besoins en clôtures et grillages. Nous proposons un large choix de clôtures pour délimiter et protéger vos espaces extérieurs. Notre savoir-faire en matière de clôtures et grillages vous permet de protéger vos proches, délimiter votre terrain et sécuriser vos animaux. Découvrez les produits Districlos adaptés aux besoins des particuliers comme des professionnels.</target>
+      </trans-unit>
+      <trans-unit id="3">
+        <source>Notre gamme de clôtures et grillages</source>
+        <target>Notre gamme de clôtures et grillages</target>
+      </trans-unit>
+      <trans-unit id="4">
+        <source>Notre sélection de clôtures et grillages est composée de produits résistants et esthétiques pour sécuriser et embellir votre propriété. Grand choix de produits : du [1]grillage rigide[/1] au [2]grillage souple[/2], des panneaux rigides en acier galvanisé en passant par les grillages en rouleau simple ou triple torsion, nos différents types de grillages sont disponibles au meilleur prix et se déclinent en plusieurs couleurs, matériaux et dimensions.</source>
+        <target>Notre sélection de clôtures et grillages est composée de produits résistants et esthétiques pour sécuriser et embellir votre propriété. Grand choix de produits : du [1]grillage rigide[/1] au [2]grillage souple[/2], des panneaux rigides en acier galvanisé en passant par les grillages en rouleau simple ou triple torsion, nos différents types de grillages sont disponibles au meilleur prix et se déclinent en plusieurs couleurs, matériaux et dimensions.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
