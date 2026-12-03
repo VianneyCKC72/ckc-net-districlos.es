@@ -1,0 +1,30 @@
+<?php
+
+/**
+ * Driver Herd/Valet pour le développement local. Herd le charge depuis la racine
+ * du dossier servi (principal ou worktree). Exclu du paquet de livraison
+ * (deploy/preprod/build-preprod.ps1) : il ne sert à rien sur Apache.
+ *
+ * Le driver Basic de Herd ne gère pas les URL « script.php/chemin » :
+ * /adminXXX/index.php/improve/modules/manage retombait sur le index.php du front (404).
+ * Ce driver sert le script PHP existant et lui passe le reste en PATH_INFO,
+ * comme le fait Apache pour les pages Symfony du back-office PrestaShop.
+ */
+class LocalValetDriver extends Valet\Drivers\BasicValetDriver
+{
+    public function frontControllerPath(string $sitePath, string $siteName, string $uri): ?string
+    {
+        if (preg_match('#^(.+?\.php)(/.*)$#', $uri, $m) && $this->isActualFile($sitePath.$m[1])) {
+            $script = $sitePath.$m[1];
+            $_SERVER['SCRIPT_FILENAME'] = $script;
+            $_SERVER['SCRIPT_NAME'] = $m[1];
+            $_SERVER['PHP_SELF'] = $m[1].$m[2];
+            $_SERVER['PATH_INFO'] = $m[2];
+            $_SERVER['DOCUMENT_ROOT'] = $sitePath;
+
+            return $script;
+        }
+
+        return parent::frontControllerPath($sitePath, $siteName, $uri);
+    }
+}
