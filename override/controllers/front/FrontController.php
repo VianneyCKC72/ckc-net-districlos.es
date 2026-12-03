@@ -239,4 +239,23 @@ class FrontController extends FrontControllerCore
         $presentedCart['totals'] = $totals;
         $this->context->smarty->assign('cart', $presentedCart);
     }
+
+    /**
+     * hreflang en langue seule (es, en, ca), sans région.
+     * Une seule URL par langue : les locales en-US / ca-es ne doivent pas doubler la balise.
+     */
+    protected function getAlternativeLangsUrl()
+    {
+        $byLanguage = [];
+        foreach (parent::getAlternativeLangsUrl() as $code => $url) {
+            $language = strtolower(str_replace('_', '-', (string) $code));
+            $language = explode('-', $language, 2)[0];
+            if ($language === '' || isset($byLanguage[$language])) {
+                continue;
+            }
+            $byLanguage[$language] = $url;
+        }
+
+        return $byLanguage;
+    }
 }

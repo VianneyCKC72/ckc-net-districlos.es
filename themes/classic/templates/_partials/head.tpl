@@ -76,13 +76,14 @@
   {block name='head_hreflang'}
     {assign var='ckc_hreflang_default' value=''}
     {foreach from=$urls.alternative_langs item=pageUrl key=code}
-      <link rel="alternate" href="{$pageUrl}" hreflang="{$code}">
-      {if !$ckc_hreflang_default && ($code|lower|substr:0:2) == 'fr'}
+      {assign var='ckc_hreflang' value=$code|lower|regex_replace:'/_/':'-'|regex_replace:'/-.*$/':''}
+      <link rel="alternate" href="{$pageUrl|escape:'html':'UTF-8'}" hreflang="{$ckc_hreflang|escape:'html':'UTF-8'}">
+      {if !$ckc_hreflang_default && $ckc_hreflang == 'es'}
         {assign var='ckc_hreflang_default' value=$pageUrl}
       {/if}
     {/foreach}
     {if $ckc_hreflang_default}
-      <link rel="alternate" href="{$ckc_hreflang_default}" hreflang="x-default">
+      <link rel="alternate" href="{$ckc_hreflang_default|escape:'html':'UTF-8'}" hreflang="x-default">
     {/if}
   {/block}
 
